@@ -43,6 +43,39 @@ Vercel hosts the static site at `tally.asher-nyu.com`. [website/vercel.json](web
 
 These checks cover the public pages. They do not assert physical-device iCloud validation, a complete accessibility audit, or App Review approval.
 
+## Mac update 1.0.5
+
+Version **1.0.5 (26)** quits Tally when the final Mac window closes. An open
+file, Settings, or Privacy & Support window keeps the app running. The next
+launch follows the saved launch preference, including the last used file.
+Automatic quit finishes pending reminder updates, background scheduling, and
+file-bookmark work through the native termination flow. Opening another window
+while that work finishes cancels the automatic quit.
+
+The Mac version was submitted on October 12, 2026 and showed **Waiting for Review**,
+with automatic release after approval. The What’s New wording is unchanged:
+“Bug fixes and improvements.” iPhone and iPad remain on version 1.0.4.
+[SubmissionReceipt.json](Updates/1.0.5/SubmissionReceipt.json) records the review
+submission and its App Store Connect link.
+
+All **259 Mac unit tests across 19 suites** and **10 Mac window-lifecycle UI tests**
+passed. The interface tests cover final-window quit, multiple files, Settings,
+Privacy & Support, cancelling the file browser, launch preferences, and an edit
+saved immediately before closing the final window. Eight new unit regressions
+cover queued reminder additions/removals, background and bookmark completion,
+duplicate quit requests, and reopening a window while quit is pending. The iOS
+Simulator build passed without installing or booting a simulator.
+[Verification.json](Updates/1.0.5/Verification.json) records tests, source matching,
+package verification, and upload evidence. The nine product screenshots remain
+unchanged.
+
+Development and test apps were removed after submission. The original App Store
+installation, version 1.0.4 (25), remains intact and was restored to its previous
+running state. Release packages, verified compressed archives, debug symbols,
+and test evidence are retained.
+[InstallationCleanupVerification.json](Updates/1.0.5/InstallationCleanupVerification.json)
+records the final filesystem, Spotlight, application-lookup, and signature checks.
+
 ## iPhone, iPad, and Mac update 1.0.4
 
 Version **1.0.4 (25)** uses “Get reminders for scheduled income and expenses.”

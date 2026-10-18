@@ -1,0 +1,89 @@
+{
+  "Current": {
+    "visibleFileMenuTitles": [
+      "New",
+      "Open\u2026",
+      "Close",
+      "Close All",
+      "Save",
+      "Save As\u2026",
+      "Duplicate",
+      "Rename\u2026",
+      "Move To\u2026",
+      "Share",
+      "AirDrop",
+      "Mail",
+      "Messages",
+      "Notes",
+      "Freeform",
+      "More\u2026"
+    ],
+    "fileMenuActionIdentifiers": [
+      "newDocument:",
+      "openDocument:",
+      "performClose:",
+      "closeAll:",
+      "saveDocument:",
+      "saveDocumentAs:",
+      "duplicateDocument:",
+      "renameDocument:",
+      "moveDocument:",
+      "_shareFromInterposedItem:",
+      "_shareFromInterposedItem:",
+      "_shareFromInterposedItem:",
+      "_shareFromInterposedItem:",
+      "_shareFromInterposedItem:",
+      "_shareFromInterposedItem:",
+      "_shareFromInterposedItem:"
+    ],
+    "nativeMenuItemLabelsEmpty": true,
+    "openRecentPresent": false
+  },
+  "Prepatch": {
+    "visibleFileMenuTitles": [
+      "New",
+      "Open\u2026",
+      "Close",
+      "Close All",
+      "Save",
+      "Save As\u2026",
+      "Duplicate",
+      "Rename\u2026",
+      "Move To\u2026",
+      "Share",
+      "AirDrop",
+      "Mail",
+      "Messages",
+      "Notes",
+      "Freeform",
+      "More\u2026"
+    ],
+    "fileMenuActionIdentifiers": [
+      "newDocument:",
+      "openDocument:",
+      "performClose:",
+      "closeAll:",
+      "saveDocument:",
+      "saveDocumentAs:",
+      "duplicateDocument:",
+      "renameDocument:",
+      "moveDocument:",
+      "_shareFromInterposedItem:",
+      "_shareFromInterposedItem:",
+      "_shareFromInterposedItem:",
+      "_shareFromInterposedItem:",
+      "_shareFromInterposedItem:",
+      "_shareFromInterposedItem:",
+      "_shareFromInterposedItem:"
+    ],
+    "nativeMenuItemLabelsEmpty": true,
+    "openRecentPresent": false
+  },
+  "unchangedVisibleMenuTitles": true,
+  "unchangedNativeActionIdentifiers": true,
+  "fixtureArguments": [
+    "-NSRecentDocumentsLimit",
+    "0"
+  ],
+  "proposedTestCorrection": "Check existing public-action identifiers for Close, Save, Rename, Move and direct native Open. Record Open Recent as absent in this same isolated fixture before and after; do not add/remove a product menu item to satisfy a label-prefix check."
+}

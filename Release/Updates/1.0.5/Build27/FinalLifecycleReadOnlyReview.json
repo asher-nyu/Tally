@@ -1,0 +1,25 @@
+{
+  "workspace": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/FinalWorkspace",
+  "manifestSHA256": "fb2fcc535906d24da72d686516524d7ab342157b45f164dd039e6359dd9cde5c",
+  "sourceMatches": true,
+  "readOnly": true,
+  "sourceChangesDuringReview": false,
+  "findings": [],
+  "checked": [
+    "New token begins before the browser cancels; returned native document owns its window lifecycle.",
+    "Open batch token begins before browser completion releases its token; individual native open callbacks balance their tokens.",
+    "Launch token is balanced by defer across bookmark success, cancellation, recent-file fallback, and browser presentation.",
+    "New tokens finish on a visible/minimized returned document window or removal of the native document; weak references avoid retaining closed documents.",
+    "Automatic quit refuses live native Open/Save panels and presentation work before entering terminateLater; final drain repeats the same predicate.",
+    "Ordinary browser Cancel re-evaluates idle state and preserves existing reminder/background/bookmark drains.",
+    "Explicit Quit keeps previous terminateNow behavior; the new suppression flag is set only at irreversible applicationWillTerminate, so cancelled Quit cannot leave a persistent flag.",
+    "Menu routing matches only public openDocument selector; unchanged action/title/shortcut/submenus preserve native Open Recent and other File actions.",
+    "Menu routing records and native targets are weak; observers are registered only once during app launch; changed action restores native target without overwriting SwiftUI action.",
+    "All new production/test code is macOS-conditional; iOS/iPadOS document launch behavior is unchanged."
+  ],
+  "requiredRuntimeVerification": [
+    "QA must verify File/Open and Command-O show newDocumentFromBrowserButton after native menu activation/regeneration.",
+    "QA must finish New/Open/edit/save/close/relaunch, normal Cancel, Settings/Privacy keepalive and genuine final-window quit checks from the same frozen source."
+  ],
+  "unitVerification": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/MacUnitTestsVerification.json"
+}

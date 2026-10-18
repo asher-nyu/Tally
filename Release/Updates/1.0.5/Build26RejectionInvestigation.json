@@ -1,0 +1,69 @@
+{
+  "recordedAt": "2026-10-13T17:16:25.061501+00:00",
+  "sourceVersion": "1.0.5",
+  "sourceBuild": "26",
+  "hostMacOS": "27.0.1",
+  "hostBuild": "26A434",
+  "productionLifecycleChangedForReproduction": false,
+  "fixtureIsolation": "UUID-owned cache directory and defaults suite via existing DEBUG MacLaunchTestSupport",
+  "actualReproductionResultBundle": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/BrowserHandoffsUnpatched.xcresult",
+  "actualReproductionLog": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/BrowserHandoffsUnpatched.log",
+  "newDocument": {
+    "steps": [
+      "Launch with no last-used bookmark",
+      "Click native initial browser New Document"
+    ],
+    "result": "Tally exits before Cash Flow file window appears; XCTest teardown sees process ID 0",
+    "trace": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/NativeCallbackTraces/17DD11F6-DC6F-45C2-99F7-49E52C68C056.jsonl",
+    "termination": "applicationShouldTerminateAfterLastWindowClosed -> applicationShouldTerminate(automatic=true) -> hasOpenWindow(false) -> reply(true)",
+    "browserCompletion": "urls=nil; browserPresented cleared before delegate automatic quit",
+    "registeredDocumentsAtTermination": 0,
+    "documentFactoryCalledBeforeExit": false
+  },
+  "browserOpen": {
+    "steps": [
+      "Launch with no last-used bookmark",
+      "Command-Shift-G",
+      "Type exact owned Launch-A.tally path",
+      "Press Return"
+    ],
+    "result": "Tally exits before remaining Open button can be found",
+    "trace": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/NativeCallbackTraces/AA4A6449-EB8C-4D69-85A1-086C93137BAF.jsonl",
+    "browserPresentedAtTermination": true,
+    "visibleOpenPanelAtTermination": true,
+    "terminationReply": true
+  },
+  "cancelComparison": {
+    "functionalAssertionsReached": "browser closes and app quits",
+    "trace": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/NativeCallbackTraces/E7F8A2B4-4ED1-40F4-ACAC-738D054A36E1.jsonl"
+  },
+  "genuineLastDocumentCloseComparison": {
+    "functionalAssertionsReached": "closing last document quits; subsequent launch reopens same fixture",
+    "trace": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/NativeCallbackTraces/B139E017-A1B9-4D88-A31D-F862E392C27D.jsonl"
+  },
+  "traceDiagnosticCaveat": "Trace run teardown tried exporting directly from sandboxed XCTest and failed. Root-level copy preserved cache traces; trace-export failure is separate from functional assertions. Uninstrumented reproduction has no trace-export changes.",
+  "crashReportsGenerated": [],
+  "setupFailuresExcludedFromApplicationReproduction": [
+    "Unsigned runner blocked by Gatekeeper before bootstrap",
+    "First signed runner timed out awaiting UI Automation authentication"
+  ],
+  "sourceEditsOwned": [
+    "Tests/UI/TallyLaunchSettingsTests.swift"
+  ],
+  "externalDiagnosticsOnly": [
+    "DiagnosticsWorkspace/Sources/Storage/MacLaunchCoordinator.swift",
+    "DiagnosticsWorkspace/Sources/TallyApp.swift",
+    "DiagnosticsWorkspace/Tests/UI/TallyLaunchSettingsTests.swift"
+  ],
+  "rejection": {
+    "guideline": "2.1(a) Performance: App Completeness",
+    "version": "1.0.5",
+    "build": "26",
+    "reviewDevice": "MacBook Air 15-inch M3 (2024)",
+    "reviewOS": "macOS 27.0.1",
+    "reportedTrigger": "Click New Document upon launch",
+    "reviewReport": "App crashed/disappeared; no crash log generated",
+    "submissionId": "6d27cded-c397-4fbc-9241-eb37a48165aa"
+  },
+  "previousTestGap": "The prior 10 Mac launch/window tests covered browser Cancel and existing documents, but omitted initial browser New Document and the Go to Folder/Open handoff."
+}

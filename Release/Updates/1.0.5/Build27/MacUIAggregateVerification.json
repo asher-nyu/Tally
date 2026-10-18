@@ -1,0 +1,78 @@
+{
+  "recordedAt": "2026-10-13T18:00:18.688052+00:00",
+  "version": "1.0.5",
+  "build": "27",
+  "hostMacOS": "27.0.1",
+  "hostBuild": "26A434",
+  "result": "passed",
+  "coverage": "15 distinct native launch/window UI regressions passed in aggregate; not a single clean15-case run",
+  "aggregatePassedCount": 15,
+  "passedCaseNames": [
+    "testCancellingTheInitialFileBrowserWithoutAnOpenWindowQuits",
+    "testClosedLastUsedFileReopensOnNextLaunch",
+    "testClosingOneOfTwoDocumentsKeepsTallyOpenAndClosingTheLastQuits",
+    "testCommandNCreatesEditableCashFlowWhileAnotherFileIsOpen",
+    "testCommandOpenBrowserCancelKeepsOriginalThenFinalCloseQuits",
+    "testEditingThenImmediatelyClosingTheLastWindowPreservesTheSavedAmount",
+    "testFileOpenBrowserCreatesASecondEditableDocumentAndKeepsTheOriginal",
+    "testMissingLastUsedFileFallsBackToBrowserWithoutCreatingAFile",
+    "testNewDocumentFromInitialBrowserCreatesEditableCashFlowAndReopensAfterClose",
+    "testOpeningExistingFileFromInitialBrowserKeepsTallyRunningAndRemembersIt",
+    "testPreviousVersionRecentFileIsAdoptedAndRemembered",
+    "testPrivacySupportKeepsTallyOpenUntilItsLastWindowCloses",
+    "testRenamedLastUsedFileReopensThroughItsBookmark",
+    "testSettingsKeepsTallyOpenUntilItsLastWindowCloses",
+    "testSettingsKeyboardShortcutAndMenuPersistBrowserChoiceAcrossRelaunch"
+  ],
+  "originalRun": {
+    "resultBundle": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/MacUIFinal.xcresult",
+    "log": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/MacUIFinal.log",
+    "summary": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/MacUIFinalSummary.json",
+    "passed": 14,
+    "failed": 1,
+    "failure": "Test preflight queried empty XCUI MenuItem.label for Open Recent; stopped before action",
+    "runtimeWarnings": [
+      {
+        "issueType": "Runtime Warning",
+        "message": "[Internal] Thread running at User-interactive quality-of-service class waiting on a lower QoS thread running at Default quality-of-service class. Investigate ways to avoid priority inversions"
+      }
+    ]
+  },
+  "reviewedCorrection": {
+    "resultBundle": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/MacUIFileOpenCorrected.xcresult",
+    "log": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/MacUIFileOpenCorrected.log",
+    "summary": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/MacUIFileOpenCorrectedSummary.json",
+    "passed": 1,
+    "failed": 0,
+    "caseNames": [
+      "testFileOpenBrowserCreatesASecondEditableDocumentAndKeepsTheOriginal"
+    ],
+    "reasonEvidence": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/NativeFileMenuComparison.json",
+    "reasonEvidenceSHA256": "f90663b85d4e60dd9d10405b89104699f8bdc96005ff9767a955dc8945f3549e",
+    "testChangeHashes": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/UIHelperCorrectionHashes.json"
+  },
+  "lineage": {
+    "archiveSourceManifest": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/FinalFrozenSourceHashes.json",
+    "archiveSourceManifestSHA256": "fb2fcc535906d24da72d686516524d7ab342157b45f164dd039e6359dd9cde5c",
+    "correctedQASourceManifest": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/CorrectedQASourceHashes.json",
+    "correctedQASourceManifestSHA256": "e929b1c0ec6bba99a2bd8512f78f0a55107febe663384afcf80ac4fcf8afec11",
+    "onlyChangedSourcePath": [
+      "Tests/UI/TallyLaunchSettingsTests.swift"
+    ],
+    "allProductionSourceHashesUnchanged": true,
+    "currentQAManifestAll101FilesVerified": true,
+    "binarySigningLineageRecord": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/TestOnlyRebuildAppBinaryVerification.json",
+    "binarySigningLineageRecordSHA256": "1be6b4f184a60f4f534cd08caca6b94d8aece856a6fa1438d0fd0595e5d03ce4"
+  },
+  "fixturePrivacyNuance": "The native picker visually restores the existing Tally iCloud folder despite DEBUG directoryURL request. No personal file was opened or used. All selected document contents, New destinations, edits, reads and cleanup were validated UUID-owned cache fixtures. These private QA images are not Product Assets/public screenshots.",
+  "privateVisualQACaptures": {
+    "createdCashFlowEmpty": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/FinalUIVisualQA/OriginalRun/2ED3B696-1D53-4996-B5B3-3196762DB95D.png",
+    "createdCashFlowEditReopened": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/FinalUIVisualQA/OriginalRun/CCA9E997-0802-413E-AE96-8D31B8C53B47.png",
+    "nativeBrowserPrivate": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/FinalUIVisualQA/CorrectedFile/75339833-C35A-440D-8C66-F1CAE571EACE.png",
+    "nativeFileMenu": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/FinalUIVisualQA/CorrectedFile/348D2014-E827-4433-839E-6CD6555661CE.png",
+    "secondEditableDocument": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/FinalUIVisualQA/CorrectedFile/E3BA8758-F0CB-4A19-9C19-8B012832D850.png",
+    "initialBrowserPrivate": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/FinalUIVisualQA/OriginalRun/42E9D270-EA35-4733-890B-5696006FFFDB.png"
+  },
+  "productScreenshotsChanged": false,
+  "gitAccessed": false
+}

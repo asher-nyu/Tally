@@ -1,0 +1,60 @@
+{
+  "recordedAtUTC": "2026-10-13T18:01:08.839982+00:00",
+  "version": "1.0.5",
+  "build": "27",
+  "platform": "macOS",
+  "allRequiredChecksPassed": true,
+  "sourceManifestSHA256": "fb2fcc535906d24da72d686516524d7ab342157b45f164dd039e6359dd9cde5c",
+  "correctedQASourceManifestSHA256": "e929b1c0ec6bba99a2bd8512f78f0a55107febe663384afcf80ac4fcf8afec11",
+  "archiveProductionSourceManifestSHA256": "d25f5f117fea71b7fecab06570ff0f008b33c057202fa1a0842092cebde7dc7c",
+  "checks": {
+    "unitTests": 264,
+    "nativeUIRegressionsPassed": 15,
+    "nativeUIRuns": "14 original passing cases plus one reviewed test-attribute correction and successful targeted rerun; original failure retained",
+    "optimizedReleaseQACases": 6,
+    "releaseQALimitation": "Optimized Release QA retains DEBUG-only fixture isolation and is not the exact App Store distribution binary. Production archive/package verification is separate and unchanged. No actual iCloud or personal financial document was used.",
+    "iOSReleaseCompileOnly": "Passed",
+    "productionSignatureAndPackageResources": "Passed",
+    "productionSourceUnchangedThroughTestCorrection": true
+  },
+  "evidence": [
+    {
+      "path": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/MacUnitTestsVerification.json",
+      "sha256": "3a7a5b552cf9b6e651dff90cf4ed563c0c5f9751e7e48a27c1500e0433801095"
+    },
+    {
+      "path": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/MacUIAggregateVerification.json",
+      "sha256": "abbeda8079194b976f7ad14f2913dae598430ca70860e1aaa5953560054aeab6"
+    },
+    {
+      "path": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/OptimizedReleaseQAVerification.json",
+      "sha256": "81761b44afe41de6ba76fcd91c20da9d04a1eaa5c62a61ea70d90a443592c923"
+    },
+    {
+      "path": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/TestOnlyRebuildAppBinaryVerification.json",
+      "sha256": "1be6b4f184a60f4f534cd08caca6b94d8aece856a6fa1438d0fd0595e5d03ce4"
+    },
+    {
+      "path": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/NativeFileMenuComparison.json",
+      "sha256": "f90663b85d4e60dd9d10405b89104699f8bdc96005ff9767a955dc8945f3549e"
+    },
+    {
+      "path": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/FinalLifecycleReadOnlyReview.json",
+      "sha256": "82c167de66ed913197281c18d4cfaefb73f7776d8fc82fd2abf4ac121048a3db"
+    },
+    {
+      "path": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/Distribution/QAOnlyTestCorrectionVerification.json",
+      "sha256": "0765c240fb6c2200b303c2a3b42269765015374403b6486c2653ea75a07265f6"
+    },
+    {
+      "path": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/Distribution/IOSBoundaryVerification.json",
+      "sha256": "043b1f6483bb9e23311f6e9222d97a17dbea424655688ca38c705b544f3d64de"
+    },
+    {
+      "path": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/Distribution/DistributionVerification.json",
+      "sha256": "fd88759e091662bc0ac58310571256a103e11b02a31676d0e30fdf620ae8855b"
+    }
+  ],
+  "gitAccessed": false,
+  "productScreenshotsChanged": false
+}

@@ -1,0 +1,58 @@
+{
+  "command": [
+    "/usr/bin/xcodebuild",
+    "-project",
+    "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/FinalWorkspace/Tally.xcodeproj",
+    "-scheme",
+    "Tally",
+    "-destination",
+    "platform=macOS,arch=arm64",
+    "-derivedDataPath",
+    "/private/tmp/TallyNewDocumentRepro-20261013/DerivedFinalMacUnit",
+    "-resultBundlePath",
+    "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/MacUnitTestsFinal.xcresult",
+    "-parallel-testing-enabled",
+    "NO",
+    "-allowProvisioningUpdates",
+    "test",
+    "-only-testing:TallyTests"
+  ],
+  "exitCode": 0,
+  "elapsedSeconds": 29.84,
+  "workspace": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/FinalWorkspace",
+  "derivedData": "/private/tmp/TallyNewDocumentRepro-20261013/DerivedFinalMacUnit",
+  "manifestPath": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/FinalFrozenSourceHashes.json",
+  "manifestSHA256": "fb2fcc535906d24da72d686516524d7ab342157b45f164dd039e6359dd9cde5c",
+  "manifestFiles": 101,
+  "sourceMatchesBefore": true,
+  "log": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/MacUnitTestsFinal.log",
+  "xcresult": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/MacUnitTestsFinal.xcresult",
+  "packagingRetryReason": "Documents File Provider attached FinderInfo metadata to first generated bundle; retried outside Documents without source changes.",
+  "sourceMismatchesAfter": [],
+  "sourceMatchesAfter": true,
+  "namedTestsPassed": 264,
+  "namedTestsTotal": 264,
+  "failedTests": 0,
+  "suiteCount": 20,
+  "testRunDurationSeconds": 6.233,
+  "result": "Passed",
+  "xcodeTestSucceeded": true,
+  "runtimeWarnings": [
+    {
+      "issueType": "Runtime Warning",
+      "message": "Thread running at User-initiated quality-of-service class waiting on a lower QoS thread running at Utility quality-of-service class. Investigate ways to avoid priority inversions",
+      "sourceURL": "file:///Users/asherbloom/Documents/Codex/Tally%20App%20Review%20Investigation%202026-10-13/FinalWorkspace/Tests/Unit/MacDocumentLifetimeTests.swift"
+    }
+  ],
+  "signedHostVerification": {
+    "appPath": "/private/tmp/TallyNewDocumentRepro-20261013/DerivedFinalMacUnit/Build/Products/Debug/Tally.app",
+    "strictVerifyExitCode": 0,
+    "diagnostics": "--prepared:/private/tmp/TallyNewDocumentRepro-20261013/DerivedFinalMacUnit/Build/Products/Debug/Tally.app/Contents/MacOS/__preview.dylib\n--validated:/private/tmp/TallyNewDocumentRepro-20261013/DerivedFinalMacUnit/Build/Products/Debug/Tally.app/Contents/MacOS/__preview.dylib\n--prepared:/private/tmp/TallyNewDocumentRepro-20261013/DerivedFinalMacUnit/Build/Products/Debug/Tally.app/Contents/MacOS/Tally.debug.dylib\n--validated:/private/tmp/TallyNewDocumentRepro-20261013/DerivedFinalMacUnit/Build/Products/Debug/Tally.app/Contents/MacOS/Tally.debug.dylib\n--prepared:/private/tmp/TallyNewDocumentRepro-20261013/DerivedFinalMacUnit/Build/Products/Debug/Tally.app/Contents/PlugIns/TallyTests.xctest\n--validated:/private/tmp/TallyNewDocumentRepro-20261013/DerivedFinalMacUnit/Build/Products/Debug/Tally.app/Contents/PlugIns/TallyTests.xctest\n/private/tmp/TallyNewDocumentRepro-20261013/DerivedFinalMacUnit/Build/Products/Debug/Tally.app: valid on disk\n/private/tmp/TallyNewDocumentRepro-20261013/DerivedFinalMacUnit/Build/Products/Debug/Tally.app: satisfies its Designated Requirement",
+    "signatureFacts": [
+      "Identifier=com.asherbloom.Tally",
+      "Authority=Apple Development: Asher  Bloom (54WN4S5QLB)",
+      "TeamIdentifier=Q5VAMXPYZN"
+    ]
+  },
+  "unitHostProcessesBeforeDesktopHandoff": []
+}

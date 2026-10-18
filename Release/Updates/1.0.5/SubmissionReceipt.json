@@ -1,0 +1,21 @@
+{
+  "appId": "6816792539",
+  "bundleIdentifier": "com.asherbloom.Tally",
+  "platform": "macOS",
+  "version": "1.0.5",
+  "build": "26",
+  "whatsNew": "Bug fixes and improvements.",
+  "status": "Waiting for Review",
+  "submissionId": "6d27cded-c397-4fbc-9241-eb37a48165aa",
+  "appStoreConnectURL": "https://appstoreconnect.apple.com/apps/6816792539/distribution/reviewsubmissions/details/6d27cded-c397-4fbc-9241-eb37a48165aa",
+  "verifiedAt": "2026-10-12T13:55:49.265621+00:00",
+  "reviewSubmissionConfirmed": true,
+  "uploadSucceeded": true,
+  "automaticReleaseAfterApproval": true,
+  "gitAccessed": false,
+  "betaCleanupComplete": true,
+  "verification": "/Users/asherbloom/Downloads/Tally/Release/Updates/1.0.5/Verification.json",
+  "evidenceFolder": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch",
+  "betaCleanupVerifiedAt": "2026-10-12T13:59:35.281032+00:00",
+  "cleanupVerification": "/Users/asherbloom/Downloads/Tally/Release/Updates/1.0.5/InstallationCleanupVerification.json"
+}

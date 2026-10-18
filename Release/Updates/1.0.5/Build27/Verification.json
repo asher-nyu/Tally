@@ -1,0 +1,158 @@
+{
+  "recordedAtUTC": "2026-10-13T18:15:16.431691+00:00",
+  "version": "1.0.5",
+  "build": "27",
+  "platform": "macOS",
+  "result": "Fixed, verified, resubmitted, Beta cleanup complete",
+  "cause": "The last-window policy treated native file-browser dismissal and temporary Go to Folder closure as finishing Tally. It deliberately terminated before new document creation, rather than crashing.",
+  "fix": "Own native New/Open/Cancel handoffs with operation tokens; keep active Open/Save panels and pending creation/opening out of automatic termination; retain automatic quit and pending notification/bookmark drains for actual final-window closure.",
+  "previousTestGap": "Prior ten window/launch tests omitted initial New Document and the initial Open/Go to Folder handoff.",
+  "verification": {
+    "unitTests": 264,
+    "nativeUIRegressionsPassed": 15,
+    "nativeUIRuns": "14 original passing cases plus one reviewed test-attribute correction and successful targeted rerun; original failure retained",
+    "optimizedReleaseQACases": 6,
+    "releaseQALimitation": "Optimized Release QA retains DEBUG-only fixture isolation and is not the exact App Store distribution binary. Production archive/package verification is separate and unchanged. No actual iCloud or personal financial document was used.",
+    "iOSReleaseCompileOnly": "Passed",
+    "productionSignatureAndPackageResources": "Passed",
+    "productionSourceUnchangedThroughTestCorrection": true
+  },
+  "readinessEvidence": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/Distribution/ReleaseReadiness.json",
+  "reproductionEvidence": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/NativeLaunchReproduction.json",
+  "distribution": {
+    "verifiedAt": "2026-10-13T17:36:29.870212+00:00",
+    "platform": "macOS",
+    "version": "1.0.5",
+    "build": "27",
+    "bundleIdentifier": "com.asherbloom.Tally",
+    "strictSignatureValid": true,
+    "packageSignatureTrusted": true,
+    "entitlements": {
+      "com.apple.application-identifier": "Q5VAMXPYZN.com.asherbloom.Tally",
+      "com.apple.developer.icloud-container-environment": "Production",
+      "com.apple.developer.icloud-container-identifiers": [
+        "iCloud.com.asherbloom.Tally"
+      ],
+      "com.apple.developer.icloud-services": [
+        "CloudDocuments"
+      ],
+      "com.apple.developer.team-identifier": "Q5VAMXPYZN",
+      "com.apple.developer.ubiquity-container-identifiers": [
+        "iCloud.com.asherbloom.Tally"
+      ],
+      "com.apple.security.app-sandbox": true,
+      "com.apple.security.files.bookmarks.app-scope": true,
+      "com.apple.security.files.user-selected.read-write": true
+    },
+    "iconName": "TallyIcon",
+    "assetCatalogPresent": true,
+    "privacyManifestMatchesSource": true,
+    "originalSounds": [
+      {
+        "name": "Bamboo.caf",
+        "sha256": "95de3cc1e63cefda6d75461e4cfec7a53d9bc71ea0c8db371e28fc2019b0ea76"
+      },
+      {
+        "name": "Bell.caf",
+        "sha256": "060d483df1604f5bbbe181176e45b8a056bef2b78382d845d70392953d0ba694"
+      },
+      {
+        "name": "Chime.caf",
+        "sha256": "25133da555bdbebf3eac0e26ff651e04529a11a6505008e17dcd3d2de600478d"
+      },
+      {
+        "name": "Chord.caf",
+        "sha256": "60de1ffcf17c3850c15a1779897859eae59667f738f0a50c5e22400973c24650"
+      },
+      {
+        "name": "Rebound.caf",
+        "sha256": "f228b279d55fe1097b06fc6544148f8a6ae80d8c0a7d2ec0eff7e046b8602381"
+      }
+    ],
+    "package": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-13/Tally New Document Patch/Distribution/MacExport/Tally.pkg",
+    "packageSHA256": "37509516ce3e39da250654e2b610e91f980361f4ad1bd3befa0c90ba2473714f",
+    "packageBytes": 3607383,
+    "expandedVerificationApp": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-13/Tally New Document Patch/Distribution/MacPackageVerification/com.asherbloom.Tally.pkg/Payload/Tally.app",
+    "sourceManifestSHA256": "fb2fcc535906d24da72d686516524d7ab342157b45f164dd039e6359dd9cde5c"
+  },
+  "uploads": {
+    "macOS": {
+      "startedAt": "2026-10-13T18:01:13.428163+00:00",
+      "completedAt": "2026-10-13T18:02:23.345060+00:00",
+      "version": "1.0.5",
+      "build": "27",
+      "bundleIdentifier": "com.asherbloom.Tally",
+      "xcodebuildExitCode": 0,
+      "exportSucceeded": true,
+      "uploadSuccessLines": [
+        "2026-10-13 14:02:23.327 xcodebuild[70889:4902692] Progress 100%: Uploaded package is processing.",
+        "2026-10-13 14:02:23.330 xcodebuild[70889:4902692] Progress 100%: Upload succeeded.",
+        "Uploaded Tally",
+        "** EXPORT SUCCEEDED **"
+      ],
+      "log": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/Distribution/MacUpload.log",
+      "verifiedLocalExportPackageSHA256": "37509516ce3e39da250654e2b610e91f980361f4ad1bd3befa0c90ba2473714f",
+      "uploadIsASeparateExportOfTheSameVerifiedArchive": true,
+      "sourceManifestSHA256": "fb2fcc535906d24da72d686516524d7ab342157b45f164dd039e6359dd9cde5c",
+      "sourceLineage": {
+        "originalArchiveSourceManifestSHA256": "fb2fcc535906d24da72d686516524d7ab342157b45f164dd039e6359dd9cde5c",
+        "qaUsesOriginalFullSourceManifest": false,
+        "correctedQASourceManifestSHA256": "e929b1c0ec6bba99a2bd8512f78f0a55107febe663384afcf80ac4fcf8afec11",
+        "archiveProductionSourceManifestSHA256": "d25f5f117fea71b7fecab06570ff0f008b33c057202fa1a0842092cebde7dc7c",
+        "testOnlyCorrectionEvidence": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/Distribution/QAOnlyTestCorrectionVerification.json",
+        "fullQAAndArchiveSourceManifestsDifferOnlyInNamedUITest": true
+      },
+      "status": "Uploaded to App Store Connect; processing and review submission require separate verification."
+    }
+  },
+  "submissionReceipt": "/Users/asherbloom/Downloads/Tally/Release/Updates/1.0.5/Build27/SubmissionReceipt.json",
+  "submission": {
+    "appId": "6816792539",
+    "bundleIdentifier": "com.asherbloom.Tally",
+    "platform": "macOS",
+    "version": "1.0.5",
+    "build": "27",
+    "whatsNew": "Bug fixes and improvements.",
+    "status": "Waiting for Review",
+    "submissionId": "6d27cded-c397-4fbc-9241-eb37a48165aa",
+    "appStoreConnectURL": "https://appstoreconnect.apple.com/apps/6816792539/distribution/reviewsubmissions/details/6d27cded-c397-4fbc-9241-eb37a48165aa",
+    "verifiedAtUTC": "2026-10-13T18:10:10.631554+00:00",
+    "reviewSubmissionConfirmed": true,
+    "uploadSucceeded": true,
+    "automaticReleaseAfterApproval": true,
+    "replacesRejectedBuild": "26",
+    "earlierReviewMessageInSameSubmissionRefersToBuild": "26",
+    "gitAccessed": false,
+    "betaCleanupComplete": true,
+    "evidenceFolder": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13",
+    "cleanupVerification": "/Users/asherbloom/Downloads/Tally/Release/Updates/1.0.5/Build27/InstallationCleanupVerification.json",
+    "cleanupVerifiedAtUTC": "2026-10-13T18:11:59.283353+00:00",
+    "originalSubmissionSnapshot": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/SubmissionReceiptBuild27.json"
+  },
+  "cleanupVerification": "/Users/asherbloom/Downloads/Tally/Release/Updates/1.0.5/Build27/InstallationCleanupVerification.json",
+  "remainingInstallation": {
+    "path": "/Applications/Tally.app",
+    "version": "1.0.4",
+    "build": "25",
+    "receiptSHA256": "2c28a57345789ec8228d8c9d55c53026ea05f1d3544c271ffd8aa0bad5a2cc4e",
+    "executableSHA256": "50e90f2c6ef5d44176a8caae0e3b395955b8d3167efd669cc429240bdf442aef",
+    "strictSignatureValid": true,
+    "appStoreSigningAuthorityVerified": true,
+    "unchangedFromBaseline": true
+  },
+  "appLookup": "/Applications/Tally.app",
+  "existingSpotlightResults": [
+    "/Applications/Tally.app"
+  ],
+  "alphaRunningStatePreserved": true,
+  "simulatorStatesRestored": true,
+  "productScreenshotsChanged": false,
+  "gitAccessed": false,
+  "personalFinancialFilesUsedInTesting": false,
+  "earlierBuild26RecordsPreserved": true,
+  "sourceLineage": {
+    "archiveFullManifest": "fb2fcc535906d24da72d686516524d7ab342157b45f164dd039e6359dd9cde5c",
+    "correctedQAFullManifest": "e929b1c0ec6bba99a2bd8512f78f0a55107febe663384afcf80ac4fcf8afec11",
+    "unchangedProductionManifest": "d25f5f117fea71b7fecab06570ff0f008b33c057202fa1a0842092cebde7dc7c"
+  }
+}

@@ -1,0 +1,23 @@
+{
+  "appId": "6816792539",
+  "bundleIdentifier": "com.asherbloom.Tally",
+  "platform": "macOS",
+  "version": "1.0.5",
+  "build": "27",
+  "whatsNew": "Bug fixes and improvements.",
+  "status": "Waiting for Review",
+  "submissionId": "6d27cded-c397-4fbc-9241-eb37a48165aa",
+  "appStoreConnectURL": "https://appstoreconnect.apple.com/apps/6816792539/distribution/reviewsubmissions/details/6d27cded-c397-4fbc-9241-eb37a48165aa",
+  "verifiedAtUTC": "2026-10-13T18:10:10.631554+00:00",
+  "reviewSubmissionConfirmed": true,
+  "uploadSucceeded": true,
+  "automaticReleaseAfterApproval": true,
+  "replacesRejectedBuild": "26",
+  "earlierReviewMessageInSameSubmissionRefersToBuild": "26",
+  "gitAccessed": false,
+  "betaCleanupComplete": true,
+  "evidenceFolder": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13",
+  "cleanupVerification": "/Users/asherbloom/Downloads/Tally/Release/Updates/1.0.5/Build27/InstallationCleanupVerification.json",
+  "cleanupVerifiedAtUTC": "2026-10-13T18:11:59.283353+00:00",
+  "originalSubmissionSnapshot": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/SubmissionReceiptBuild27.json"
+}

@@ -1,0 +1,163 @@
+{
+  "recordedAt": "2026-10-12T13:53:58.568369+00:00",
+  "version": "1.0.5",
+  "build": "26",
+  "platform": "macOS",
+  "behavior": "Quit when the last Mac window closes; keep running while another file, Settings, or Privacy & Support window remains open.",
+  "automaticQuitCompletion": "Drain already pending notification reconciliation, background scheduling, and last-file bookmark work through the native termination flow.",
+  "verification": {
+    "version": "1.0.5",
+    "build": "26",
+    "scope": "macOS last-window automatic quit",
+    "unitTests": {
+      "passed": 259,
+      "failed": 0,
+      "suites": 19,
+      "result": "Passed",
+      "resultBundle": "FinalMacUnitTests.xcresult",
+      "log": "FinalMacUnitTests.log"
+    },
+    "uiTests": {
+      "passed": 10,
+      "failed": 0,
+      "result": "Passed",
+      "resultBundle": "FinalMacWindowTests.xcresult",
+      "log": "FinalMacWindowTests.log",
+      "coverage": [
+        "Initial native file-browser Cancel quits without an open document",
+        "Last document closes and app quits; next launch reopens remembered file",
+        "Closing one of two documents keeps app open; closing last quits",
+        "Excess amount precision is rejected, committed edit survives immediate final close, untouched file remains identical, next launch shows edited amount",
+        "Missing last file falls back to browser without creating a file",
+        "Existing recent document is adopted and remembered on upgrade",
+        "Privacy and Support window keeps app running until it closes",
+        "Renamed last file is located through bookmark",
+        "Settings window keeps app running until it closes",
+        "Keyboard shortcut and menu Settings choice persist across relaunch; browser Cancel then quits"
+      ]
+    },
+    "iOSBoundaryCompile": {
+      "result": "Build succeeded",
+      "log": "FinalIOSSimulatorCompile.log",
+      "simulatorBooted": false,
+      "appInstalled": false
+    },
+    "sourceMatch": {
+      "filesCompared": 97,
+      "originalMismatch": [],
+      "workspaceMismatch": []
+    },
+    "visualReview": {
+      "reviewedActualUITestCaptures": [
+        "FinalMacWindowAttachments/B618EE12-2FFF-4B48-BF87-3624C2512410.png",
+        "FinalMacWindowAttachments/F244238B-8745-4021-893A-5D05C32713C1.png",
+        "FinalMacWindowAttachments/7308A321-15DF-496B-9C21-0188C944BDFF.png"
+      ],
+      "observations": [
+        "Privacy remains visible with native Done control and no document window",
+        "Settings remains visible with last-used preference and no document window",
+        "Relaunched fictional document displays saved $234.56 correctly"
+      ]
+    },
+    "initialHarnessDiagnostic": "InitialUIHarnessDiagnostics.json",
+    "productionFilesChangedByVerificationAgent": false,
+    "gitAccessed": false,
+    "personalDataUsed": false,
+    "productScreenshotsTouched": false
+  },
+  "distribution": {
+    "verifiedAt": "2026-10-12T13:46:06.341097+00:00",
+    "platform": "macOS",
+    "version": "1.0.5",
+    "build": "26",
+    "bundleIdentifier": "com.asherbloom.Tally",
+    "strictSignatureValid": true,
+    "packageSignatureTrusted": true,
+    "entitlements": {
+      "com.apple.application-identifier": "Q5VAMXPYZN.com.asherbloom.Tally",
+      "com.apple.developer.icloud-container-environment": "Production",
+      "com.apple.developer.icloud-container-identifiers": [
+        "iCloud.com.asherbloom.Tally"
+      ],
+      "com.apple.developer.icloud-services": [
+        "CloudDocuments"
+      ],
+      "com.apple.developer.team-identifier": "Q5VAMXPYZN",
+      "com.apple.developer.ubiquity-container-identifiers": [
+        "iCloud.com.asherbloom.Tally"
+      ],
+      "com.apple.security.app-sandbox": true,
+      "com.apple.security.files.bookmarks.app-scope": true,
+      "com.apple.security.files.user-selected.read-write": true
+    },
+    "iconName": "TallyIcon",
+    "assetCatalogPresent": true,
+    "privacyManifestMatchesSource": true,
+    "originalSounds": [
+      {
+        "name": "Bamboo.caf",
+        "sha256": "95de3cc1e63cefda6d75461e4cfec7a53d9bc71ea0c8db371e28fc2019b0ea76"
+      },
+      {
+        "name": "Bell.caf",
+        "sha256": "060d483df1604f5bbbe181176e45b8a056bef2b78382d845d70392953d0ba694"
+      },
+      {
+        "name": "Chime.caf",
+        "sha256": "25133da555bdbebf3eac0e26ff651e04529a11a6505008e17dcd3d2de600478d"
+      },
+      {
+        "name": "Chord.caf",
+        "sha256": "60de1ffcf17c3850c15a1779897859eae59667f738f0a50c5e22400973c24650"
+      },
+      {
+        "name": "Rebound.caf",
+        "sha256": "f228b279d55fe1097b06fc6544148f8a6ae80d8c0a7d2ec0eff7e046b8602381"
+      }
+    ],
+    "package": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/MacExport/Tally.pkg",
+    "packageSHA256": "1001f5555a396ebca77af69dd72519017addfb04e71c275672ec1af07167601f",
+    "packageBytes": 3586114,
+    "expandedVerificationApp": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/MacPackageVerification/com.asherbloom.Tally.pkg/Payload/Tally.app"
+  },
+  "uploads": {
+    "macOS": {
+      "startedAt": "2026-10-12T13:50:40.356106+00:00",
+      "completedAt": "2026-10-12T13:51:37.297833+00:00",
+      "version": "1.0.5",
+      "build": "26",
+      "bundleIdentifier": "com.asherbloom.Tally",
+      "xcodebuildExitCode": 0,
+      "exportSucceeded": true,
+      "uploadSuccessLines": [
+        "2026-10-12 09:51:37.279 xcodebuild[52160:4087121] Progress 100%: Uploaded package is processing.",
+        "2026-10-12 09:51:37.286 xcodebuild[52160:4087121] Progress 100%: Upload succeeded.",
+        "Uploaded Tally",
+        "** EXPORT SUCCEEDED **"
+      ],
+      "log": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/MacUpload.log",
+      "verifiedLocalPackageSHA256": "1001f5555a396ebca77af69dd72519017addfb04e71c275672ec1af07167601f",
+      "status": "Uploaded to App Store Connect; processing and review submission must be verified separately.",
+      "finalFrozenManifestSHA256": "7778db192f9a6fc3192cc036392083cf52f498707bcf84c6689b37f01d29e5a9",
+      "frozenFileCount": 97,
+      "sourceStillMatchesAtUploadCompletion": true
+    }
+  },
+  "packages": {
+    "macOS": {
+      "path": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/MacExport/Tally.pkg",
+      "sha256": "1001f5555a396ebca77af69dd72519017addfb04e71c275672ec1af07167601f",
+      "bytes": 3586114,
+      "version": "1.0.5",
+      "build": "26"
+    }
+  },
+  "evidenceFolder": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch",
+  "gitAccessed": false,
+  "productScreenshotsChanged": false,
+  "personalDataUsedForTesting": false,
+  "reviewSubmissionConfirmed": true,
+  "submissionReceipt": "/Users/asherbloom/Downloads/Tally/Release/Updates/1.0.5/SubmissionReceipt.json",
+  "betaCleanupComplete": true,
+  "cleanupVerification": "/Users/asherbloom/Downloads/Tally/Release/Updates/1.0.5/InstallationCleanupVerification.json"
+}

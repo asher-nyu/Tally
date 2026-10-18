@@ -1,0 +1,39 @@
+{
+  "recordedAt": "2026-10-13T18:00:18.688052+00:00",
+  "version": "1.0.5",
+  "build": "27",
+  "hostMacOS": "27.0.1",
+  "result": "passed",
+  "passedTests": 6,
+  "failedTests": 0,
+  "passedCaseNames": [
+    "testCancellingTheInitialFileBrowserWithoutAnOpenWindowQuits",
+    "testClosedLastUsedFileReopensOnNextLaunch",
+    "testCommandOpenBrowserCancelKeepsOriginalThenFinalCloseQuits",
+    "testFileOpenBrowserCreatesASecondEditableDocumentAndKeepsTheOriginal",
+    "testNewDocumentFromInitialBrowserCreatesEditableCashFlowAndReopensAfterClose",
+    "testOpeningExistingFileFromInitialBrowserKeepsTallyRunningAndRemembersIt"
+  ],
+  "resultBundle": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/OptimizedReleaseQA.xcresult",
+  "log": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/OptimizedReleaseQA.log",
+  "summary": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/OptimizedReleaseQASummary.json",
+  "configuration": "Release optimization with ENABLE_TESTABILITY=YES and SWIFT_ACTIVE_COMPILATION_CONDITIONS=DEBUG $(inherited)",
+  "caveat": "Optimized Release QA retains DEBUG-only fixture isolation and is not the exact App Store distribution binary. Production archive/package verification is separate and unchanged. No actual iCloud or personal financial document was used.",
+  "lineage": {
+    "archiveSourceManifest": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/FinalFrozenSourceHashes.json",
+    "archiveSourceManifestSHA256": "fb2fcc535906d24da72d686516524d7ab342157b45f164dd039e6359dd9cde5c",
+    "correctedQASourceManifest": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/CorrectedQASourceHashes.json",
+    "correctedQASourceManifestSHA256": "e929b1c0ec6bba99a2bd8512f78f0a55107febe663384afcf80ac4fcf8afec11",
+    "onlyChangedSourcePath": [
+      "Tests/UI/TallyLaunchSettingsTests.swift"
+    ],
+    "allProductionSourceHashesUnchanged": true,
+    "currentQAManifestAll101FilesVerified": true,
+    "binarySigningLineageRecord": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/TestOnlyRebuildAppBinaryVerification.json",
+    "binarySigningLineageRecordSHA256": "1be6b4f184a60f4f534cd08caca6b94d8aece856a6fa1438d0fd0595e5d03ce4"
+  },
+  "runtimeWarnings": [],
+  "fixturePrivacyNuance": "The native picker visually restores the existing Tally iCloud folder despite DEBUG directoryURL request. No personal file was opened or used. All selected document contents, New destinations, edits, reads and cleanup were validated UUID-owned cache fixtures. These private QA images are not Product Assets/public screenshots.",
+  "privateVisualQAFolder": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/FinalUIVisualQA/OptimizedReleaseQA",
+  "gitAccessed": false
+}

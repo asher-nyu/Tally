@@ -200,6 +200,11 @@ final class NotificationCoordinator {
         await worker?.value
     }
 
+    /// Finish edits already queued without refreshing unchanged system requests.
+    func waitForPendingReconciliation() async {
+        while let worker { await worker.value }
+    }
+
     private func persistCache() {
         guard cacheAvailable else { return }
         do {

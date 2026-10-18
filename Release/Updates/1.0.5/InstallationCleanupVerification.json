@@ -1,0 +1,610 @@
+{
+  "status": "complete",
+  "startedAtUTC": "2026-10-12T13:58:08.692084+00:00",
+  "authorizedAfterReviewSubmission": {
+    "version": "1.0.5",
+    "build": "26",
+    "platform": "macOS",
+    "status": "Waiting for Review",
+    "submissionId": "6d27cded-c397-4fbc-9241-eb37a48165aa"
+  },
+  "removedPaths": [
+    "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedMac",
+    "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedIOSCompile",
+    "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DerivedMacArchive",
+    "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/DerivedMacArchive",
+    "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/MacPackageVerification",
+    "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/MacPackageVerification",
+    "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/Tally-macOS.xcarchive",
+    "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/Tally-macOS.xcarchive",
+    "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/T/XcodeDistPipeline.~~~vbH5LC/Root/Applications/Tally.app"
+  ],
+  "removedBetaBundles": [
+    {
+      "path": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedMac/Build/Products/Debug/TallyUITests-Runner.app",
+      "realPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedMac/Build/Products/Debug/TallyUITests-Runner.app",
+      "isSymlink": false,
+      "classification": "Beta",
+      "identifier": "com.asherbloom.TallyUITests.xctrunner",
+      "version": "1.0",
+      "build": "1",
+      "strictSignatureValid": true
+    },
+    {
+      "path": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedMac/Build/Products/Debug/Tally.app",
+      "realPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedMac/Build/Products/Debug/Tally.app",
+      "isSymlink": false,
+      "classification": "Beta",
+      "identifier": "com.asherbloom.Tally",
+      "version": "1.0.5",
+      "build": "26",
+      "strictSignatureValid": true
+    },
+    {
+      "path": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedIOSCompile/Build/Products/Debug-iphonesimulator/Tally.app",
+      "realPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedIOSCompile/Build/Products/Debug-iphonesimulator/Tally.app",
+      "isSymlink": false,
+      "classification": "Beta",
+      "identifier": "com.asherbloom.Tally",
+      "version": "1.0.5",
+      "build": "26",
+      "strictSignatureValid": false
+    },
+    {
+      "path": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/Tally-macOS.xcarchive/Products/Applications/Tally.app",
+      "realPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/Tally-macOS.xcarchive/Products/Applications/Tally.app",
+      "isSymlink": false,
+      "classification": "Beta",
+      "identifier": "com.asherbloom.Tally",
+      "version": "1.0.5",
+      "build": "26",
+      "strictSignatureValid": true
+    },
+    {
+      "path": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/MacPackageVerification/com.asherbloom.Tally.pkg/Payload/Tally.app",
+      "realPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/MacPackageVerification/com.asherbloom.Tally.pkg/Payload/Tally.app",
+      "isSymlink": false,
+      "classification": "Beta",
+      "identifier": "com.asherbloom.Tally",
+      "version": "1.0.5",
+      "build": "26",
+      "strictSignatureValid": true
+    },
+    {
+      "path": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/Tally-macOS.xcarchive/Products/Applications/Tally.app",
+      "realPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/Tally-macOS.xcarchive/Products/Applications/Tally.app",
+      "isSymlink": false,
+      "classification": "Beta",
+      "identifier": "com.asherbloom.Tally",
+      "version": "1.0.5",
+      "build": "26",
+      "strictSignatureValid": true
+    },
+    {
+      "path": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/MacPackageVerification/com.asherbloom.Tally.pkg/Payload/Tally.app",
+      "realPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/MacPackageVerification/com.asherbloom.Tally.pkg/Payload/Tally.app",
+      "isSymlink": false,
+      "classification": "Beta",
+      "identifier": "com.asherbloom.Tally",
+      "version": "1.0.5",
+      "build": "26",
+      "strictSignatureValid": true
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/T/XcodeDistPipeline.~~~vbH5LC/Root/Applications/Tally.app",
+      "realPath": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/T/XcodeDistPipeline.~~~vbH5LC/Root/Applications/Tally.app",
+      "isSymlink": false,
+      "classification": "Beta",
+      "identifier": "com.asherbloom.Tally",
+      "version": "1.0.5",
+      "build": "26",
+      "strictSignatureValid": true
+    }
+  ],
+  "preservedSymbols": [
+    {
+      "originalPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DerivedMacArchive/Build/Intermediates.noindex/ArchiveIntermediates/Tally/BuildProductsPath/Release/Tally.app.dSYM",
+      "preservedPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/PreservedSymbols/Distribution__DerivedMacArchive/Build/Intermediates.noindex/ArchiveIntermediates/Tally/BuildProductsPath/Release/Tally.app.dSYM",
+      "filesVerified": 8
+    },
+    {
+      "originalPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/DerivedMacArchive/Build/Intermediates.noindex/ArchiveIntermediates/Tally/BuildProductsPath/Release/Tally.app.dSYM",
+      "preservedPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/PreservedSymbols/Distribution__DiagnosticCandidateBeforeReminderDrain__DerivedMacArchive/Build/Intermediates.noindex/ArchiveIntermediates/Tally/BuildProductsPath/Release/Tally.app.dSYM",
+      "filesVerified": 8
+    }
+  ],
+  "preservedBuildEvidence": [
+    {
+      "originalPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedMac/Logs",
+      "preservedPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/PreservedBuildEvidence/Evidence__DerivedMac/Logs",
+      "filesVerified": 9
+    },
+    {
+      "originalPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedIOSCompile/Logs",
+      "preservedPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/PreservedBuildEvidence/Evidence__DerivedIOSCompile/Logs",
+      "filesVerified": 8
+    },
+    {
+      "originalPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DerivedMacArchive/Logs",
+      "preservedPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/PreservedBuildEvidence/Distribution__DerivedMacArchive/Logs",
+      "filesVerified": 7
+    },
+    {
+      "originalPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/DerivedMacArchive/Logs",
+      "preservedPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/PreservedBuildEvidence/Distribution__DiagnosticCandidateBeforeReminderDrain__DerivedMacArchive/Logs",
+      "filesVerified": 7
+    }
+  ],
+  "compressedArchives": [
+    {
+      "originalPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/Tally-macOS.xcarchive",
+      "preservedPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/Tally-macOS.xcarchive.tar.gz",
+      "sha256": "763dd85bc8fd6f173a7d0f2b71c425c224366df6cc13873ec13dede202733bed",
+      "size": 5276054,
+      "manifestEntriesVerified": 31,
+      "contentAndSymlinksVerified": true
+    },
+    {
+      "originalPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/Tally-macOS.xcarchive",
+      "preservedPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/Tally-macOS.xcarchive.tar.gz",
+      "sha256": "894fc96b56735e97d538efbdca3972087ed6c9f220c05fd02a96ae96d1c697a6",
+      "size": 5254273,
+      "manifestEntriesVerified": 31,
+      "contentAndSymlinksVerified": true
+    }
+  ],
+  "launchServicesOperations": [
+    {
+      "args": [
+        "/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister",
+        "-u",
+        "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-03/Tally Build24 Distribution/Verification/ExportedIPA/Payload/Tally.app"
+      ],
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister",
+        "-u",
+        "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DerivedMacArchive/Build/Intermediates.noindex/ArchiveIntermediates/Tally/InstallationBuildProductsLocation/Applications/Tally.app"
+      ],
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister",
+        "-u",
+        "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/MacPackageVerification/com.asherbloom.Tally.pkg/Payload/Tally.app"
+      ],
+      "exitCode": 1,
+      "stdout": "",
+      "stderr": "failed to scan /Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/MacPackageVerification/com.asherbloom.Tally.pkg/Payload/Tally.app: -10814\n from spotlight"
+    },
+    {
+      "args": [
+        "/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister",
+        "-u",
+        "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/Tally-macOS.xcarchive/Products/Applications/Tally.app"
+      ],
+      "exitCode": 1,
+      "stdout": "",
+      "stderr": "failed to scan /Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/Tally-macOS.xcarchive/Products/Applications/Tally.app: -10814\n from spotlight"
+    },
+    {
+      "args": [
+        "/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister",
+        "-u",
+        "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/MacPackageVerification/com.asherbloom.Tally.pkg/Payload/Tally.app"
+      ],
+      "exitCode": 1,
+      "stdout": "",
+      "stderr": "failed to scan /Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/MacPackageVerification/com.asherbloom.Tally.pkg/Payload/Tally.app: -10814\n from spotlight"
+    },
+    {
+      "args": [
+        "/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister",
+        "-u",
+        "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/Tally-macOS.xcarchive/Products/Applications/Tally.app"
+      ],
+      "exitCode": 1,
+      "stdout": "",
+      "stderr": "failed to scan /Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/Tally-macOS.xcarchive/Products/Applications/Tally.app: -10814\n from spotlight"
+    },
+    {
+      "args": [
+        "/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister",
+        "-u",
+        "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedIOSCompile/Build/Products/Debug-iphonesimulator/Tally.app"
+      ],
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister",
+        "-u",
+        "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedMac/Build/Products/Debug/Tally.app"
+      ],
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister",
+        "-u",
+        "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedMac/Build/Products/Debug/TallyUITests-Runner.app"
+      ],
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    },
+    {
+      "args": [
+        "/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister",
+        "-u",
+        "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/T/XcodeDistPipeline.~~~vbH5LC/Root/Applications/Tally.app"
+      ],
+      "exitCode": 1,
+      "stdout": "",
+      "stderr": "failed to scan /private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/T/XcodeDistPipeline.~~~vbH5LC/Root/Applications/Tally.app: -10814\n from spotlight"
+    },
+    {
+      "args": [
+        "/System/Library/Frameworks/CoreServices.framework/Frameworks/LaunchServices.framework/Support/lsregister",
+        "-f",
+        "/Applications/Tally.app"
+      ],
+      "exitCode": 0,
+      "stdout": "",
+      "stderr": ""
+    }
+  ],
+  "simulatorOperations": [],
+  "personalDataPreferencesGitAndProductScreenshotsUntouched": true,
+  "foregroundAtStart": "ChatGPT",
+  "alphaBefore": {
+    "path": "/Applications/Tally.app",
+    "version": "1.0.4",
+    "build": "25",
+    "receiptPresent": true,
+    "receiptSHA256": "2c28a57345789ec8228d8c9d55c53026ea05f1d3544c271ffd8aa0bad5a2cc4e",
+    "executableSHA256": "50e90f2c6ef5d44176a8caae0e3b395955b8d3167efd669cc429240bdf442aef",
+    "strictSignatureValid": true,
+    "signature": "Executable=/Applications/Tally.app/Contents/MacOS/Tally\nIdentifier=com.asherbloom.Tally\nFormat=app bundle with Mach-O thin (arm64)\nCodeDirectory v=20500 size=3328 flags=0x10000(runtime) hashes=93+7 location=embedded\nVersionPlatform=1\nVersionMin=1769472\nVersionSDK=1769472\nHash type=sha256 size=32\nCandidateCDHash sha256=3436b3f9b49e05f60e0e45947d2507595ea81dc6\nCandidateCDHashFull sha256=3436b3f9b49e05f60e0e45947d2507595ea81dc6867a5debeab19cd3c376ea21\nHash choices=sha256\nCMSDigest=3436b3f9b49e05f60e0e45947d2507595ea81dc6867a5debeab19cd3c376ea21\nCMSDigestType=2\nExecutable Segment base=0\nExecutable Segment limit=1228800\nExecutable Segment flags=0x1\nPage size=16384\nCDHash=3436b3f9b49e05f60e0e45947d2507595ea81dc6\nSignature size=4710\nAuthority=Apple Mac OS Application Signing\nAuthority=Apple Worldwide Developer Relations Certification Authority\nAuthority=Apple Root CA\nInfo.plist entries=38\nTeamIdentifier=Q5VAMXPYZN\nRuntime Version=27.0.0\nSealed Resources version=2 rules=13 files=8\nInternal requirements count=1 size=220\nTotal signatures=1\nChosen signature=1",
+    "unchangedFromBaseline": true
+  },
+  "beforeInventory": [
+    {
+      "path": "/Applications/Tally.app",
+      "realPath": "/Applications/Tally.app",
+      "isSymlink": false,
+      "classification": "Alpha",
+      "identifier": "com.asherbloom.Tally",
+      "version": "1.0.4",
+      "build": "25",
+      "strictSignatureValid": true
+    },
+    {
+      "path": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedMac/Build/Products/Debug/TallyUITests-Runner.app",
+      "realPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedMac/Build/Products/Debug/TallyUITests-Runner.app",
+      "isSymlink": false,
+      "classification": "Beta",
+      "identifier": "com.asherbloom.TallyUITests.xctrunner",
+      "version": "1.0",
+      "build": "1",
+      "strictSignatureValid": true
+    },
+    {
+      "path": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedMac/Build/Products/Debug/Tally.app",
+      "realPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedMac/Build/Products/Debug/Tally.app",
+      "isSymlink": false,
+      "classification": "Beta",
+      "identifier": "com.asherbloom.Tally",
+      "version": "1.0.5",
+      "build": "26",
+      "strictSignatureValid": true
+    },
+    {
+      "path": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedIOSCompile/Build/Products/Debug-iphonesimulator/Tally.app",
+      "realPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedIOSCompile/Build/Products/Debug-iphonesimulator/Tally.app",
+      "isSymlink": false,
+      "classification": "Beta",
+      "identifier": "com.asherbloom.Tally",
+      "version": "1.0.5",
+      "build": "26",
+      "strictSignatureValid": false
+    },
+    {
+      "path": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/Tally-macOS.xcarchive/Products/Applications/Tally.app",
+      "realPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/Tally-macOS.xcarchive/Products/Applications/Tally.app",
+      "isSymlink": false,
+      "classification": "Beta",
+      "identifier": "com.asherbloom.Tally",
+      "version": "1.0.5",
+      "build": "26",
+      "strictSignatureValid": true
+    },
+    {
+      "path": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/MacPackageVerification/com.asherbloom.Tally.pkg/Payload/Tally.app",
+      "realPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/MacPackageVerification/com.asherbloom.Tally.pkg/Payload/Tally.app",
+      "isSymlink": false,
+      "classification": "Beta",
+      "identifier": "com.asherbloom.Tally",
+      "version": "1.0.5",
+      "build": "26",
+      "strictSignatureValid": true
+    },
+    {
+      "path": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/Tally-macOS.xcarchive/Products/Applications/Tally.app",
+      "realPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/Tally-macOS.xcarchive/Products/Applications/Tally.app",
+      "isSymlink": false,
+      "classification": "Beta",
+      "identifier": "com.asherbloom.Tally",
+      "version": "1.0.5",
+      "build": "26",
+      "strictSignatureValid": true
+    },
+    {
+      "path": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/MacPackageVerification/com.asherbloom.Tally.pkg/Payload/Tally.app",
+      "realPath": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/MacPackageVerification/com.asherbloom.Tally.pkg/Payload/Tally.app",
+      "isSymlink": false,
+      "classification": "Beta",
+      "identifier": "com.asherbloom.Tally",
+      "version": "1.0.5",
+      "build": "26",
+      "strictSignatureValid": true
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/T/XcodeDistPipeline.~~~vbH5LC/Root/Applications/Tally.app",
+      "realPath": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/T/XcodeDistPipeline.~~~vbH5LC/Root/Applications/Tally.app",
+      "isSymlink": false,
+      "classification": "Beta",
+      "identifier": "com.asherbloom.Tally",
+      "version": "1.0.5",
+      "build": "26",
+      "strictSignatureValid": true
+    }
+  ],
+  "enumerationLimitations": [
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.ScreenTimeAgent",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.ScreenTimeAgent'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.lockoutagent",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.lockoutagent'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.progressd/ClassKit",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.progressd/ClassKit'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.exchangesync",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.exchangesync'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.LaunchServices.dv",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.LaunchServices.dv'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/dmd",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/dmd'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.nsurlsessiond",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.nsurlsessiond'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.SharedWebCredentials",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.SharedWebCredentials'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.routined/dv",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.routined/dv'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.corespeechd",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.corespeechd'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.CoreRoutine.helperservice/dv",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.CoreRoutine.helperservice/dv'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WorkflowKit.BackgroundShortcutRunner.ShortcutsSandboxCache",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WorkflowKit.BackgroundShortcutRunner.ShortcutsSandboxCache'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WebKit.WebContent.Sandbox",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WebKit.WebContent.Sandbox'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.siriactionsd.ShortcutsSandboxCache",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.siriactionsd.ShortcutsSandboxCache'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WebKit.Networking.Sandbox",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WebKit.Networking.Sandbox'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.quicklook.ThumbnailsAgent/com.apple.QuickLook.thumbnailcache",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.quicklook.ThumbnailsAgent/com.apple.QuickLook.thumbnailcache'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WebKit.GPU.Sandbox",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WebKit.GPU.Sandbox'"
+    }
+  ],
+  "betaBundleCountBefore": 8,
+  "tallyProcessesBefore": [],
+  "afterInventory": [
+    {
+      "path": "/Applications/Tally.app",
+      "realPath": "/Applications/Tally.app",
+      "isSymlink": false,
+      "classification": "Alpha",
+      "identifier": "com.asherbloom.Tally",
+      "version": "1.0.4",
+      "build": "25",
+      "strictSignatureValid": true
+    }
+  ],
+  "afterEnumerationLimitations": [
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.ScreenTimeAgent",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.ScreenTimeAgent'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.lockoutagent",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.lockoutagent'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.progressd/ClassKit",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.progressd/ClassKit'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.exchangesync",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.exchangesync'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.LaunchServices.dv",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.LaunchServices.dv'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/dmd",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/dmd'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.nsurlsessiond",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.nsurlsessiond'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.SharedWebCredentials",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.SharedWebCredentials'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.routined/dv",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.routined/dv'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.corespeechd",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.corespeechd'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.CoreRoutine.helperservice/dv",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/0/com.apple.CoreRoutine.helperservice/dv'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WorkflowKit.BackgroundShortcutRunner.ShortcutsSandboxCache",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WorkflowKit.BackgroundShortcutRunner.ShortcutsSandboxCache'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WebKit.WebContent.Sandbox",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WebKit.WebContent.Sandbox'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.siriactionsd.ShortcutsSandboxCache",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.siriactionsd.ShortcutsSandboxCache'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WebKit.Networking.Sandbox",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WebKit.Networking.Sandbox'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.quicklook.ThumbnailsAgent/com.apple.QuickLook.thumbnailcache",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.quicklook.ThumbnailsAgent/com.apple.QuickLook.thumbnailcache'"
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WebKit.GPU.Sandbox",
+      "reason": "[Errno 1] Operation not permitted: '/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WebKit.GPU.Sandbox'"
+    }
+  ],
+  "restoreAlphaRunningState": {
+    "args": [
+      "/usr/bin/open",
+      "-a",
+      "/Applications/Tally.app"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": ""
+  },
+  "alphaAfter": {
+    "path": "/Applications/Tally.app",
+    "version": "1.0.4",
+    "build": "25",
+    "receiptPresent": true,
+    "receiptSHA256": "2c28a57345789ec8228d8c9d55c53026ea05f1d3544c271ffd8aa0bad5a2cc4e",
+    "executableSHA256": "50e90f2c6ef5d44176a8caae0e3b395955b8d3167efd669cc429240bdf442aef",
+    "strictSignatureValid": true,
+    "signature": "Executable=/Applications/Tally.app/Contents/MacOS/Tally\nIdentifier=com.asherbloom.Tally\nFormat=app bundle with Mach-O thin (arm64)\nCodeDirectory v=20500 size=3328 flags=0x10000(runtime) hashes=93+7 location=embedded\nVersionPlatform=1\nVersionMin=1769472\nVersionSDK=1769472\nHash type=sha256 size=32\nCandidateCDHash sha256=3436b3f9b49e05f60e0e45947d2507595ea81dc6\nCandidateCDHashFull sha256=3436b3f9b49e05f60e0e45947d2507595ea81dc6867a5debeab19cd3c376ea21\nHash choices=sha256\nCMSDigest=3436b3f9b49e05f60e0e45947d2507595ea81dc6867a5debeab19cd3c376ea21\nCMSDigestType=2\nExecutable Segment base=0\nExecutable Segment limit=1228800\nExecutable Segment flags=0x1\nPage size=16384\nCDHash=3436b3f9b49e05f60e0e45947d2507595ea81dc6\nSignature size=4710\nAuthority=Apple Mac OS Application Signing\nAuthority=Apple Worldwide Developer Relations Certification Authority\nAuthority=Apple Root CA\nInfo.plist entries=38\nTeamIdentifier=Q5VAMXPYZN\nRuntime Version=27.0.0\nSealed Resources version=2 rules=13 files=8\nInternal requirements count=1 size=220\nTotal signatures=1\nChosen signature=1",
+    "unchangedFromBaseline": true
+  },
+  "nonLaunchingApplicationLookup": "/Applications/Tally.app",
+  "spotlightResults": [
+    "/Applications/Tally.app"
+  ],
+  "existingSpotlightResults": [
+    "/Applications/Tally.app"
+  ],
+  "simulatorStatesRestored": true,
+  "simulatorStates": {
+    "CFDD3BF1-14EB-4BAF-AB8C-81ED1E6A847E": "Shutdown",
+    "54FE7359-47BA-48DB-A7F6-A247D24403E5": "Shutdown",
+    "4A7174E2-D504-41D2-852C-B4998DB729DD": "Shutdown",
+    "1D64BC9B-0D18-4BA1-A6D4-CB83EE0D617E": "Shutdown",
+    "F42483E5-AAB4-4F6E-B839-D53F96D11D62": "Shutdown",
+    "A9B15499-4AAA-4281-B4B6-245BCCDB419B": "Shutdown",
+    "239613EF-CBA4-4955-A15E-661A21DEC327": "Shutdown",
+    "84DD4049-565F-4450-A546-4A3DD758AB53": "Shutdown",
+    "83A61359-3D0E-4AAE-B2F2-0272F98199E4": "Shutdown",
+    "F3815B7A-AD2E-4640-8A99-6C2F49E13EA8": "Shutdown",
+    "98AAE5D2-B775-4483-B046-DFF196F62EC7": "Shutdown"
+  },
+  "tallyProcessesAfter": [
+    "52719 /Applications/Tally.app/Contents/MacOS/Tally"
+  ],
+  "preservedPackages": [
+    {
+      "path": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/MacExport/Tally.pkg",
+      "sha256": "1001f5555a396ebca77af69dd72519017addfb04e71c275672ec1af07167601f",
+      "size": 3586114
+    },
+    {
+      "path": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Distribution/DiagnosticCandidateBeforeReminderDrain/MacExport/Tally.pkg",
+      "sha256": "2ae1c0fcccb380659606f6776ca1e81b542ea89056035c36ee8b9444d45c9044",
+      "size": 3573015
+    }
+  ],
+  "finishedAtUTC": "2026-10-12T13:58:19.391151+00:00",
+  "launchServicesRegisteredPathsAfter": [
+    {
+      "path": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-10-12/Tally Last Window Patch/Evidence/DerivedMac/Build/Products/Debug/TallyUITests-Runner.app",
+      "exists": false
+    },
+    {
+      "path": "/Applications/Tally.app",
+      "exists": true
+    }
+  ],
+  "existingRegisteredAppsOnlyAlpha": true,
+  "restoreSafariForeground": {
+    "args": [
+      "/usr/bin/osascript",
+      "-e",
+      "tell application \"Safari\" to activate"
+    ],
+    "exitCode": 0,
+    "stdout": "",
+    "stderr": "",
+    "reason": "Safari was foreground during initial cleanup preparation; restored after normal Alpha launch."
+  },
+  "foregroundAfterCleanup": "Safari",
+  "safariTabAfterCleanup": "https://appstoreconnect.apple.com/apps/6816792539/distribution/reviewsubmissions/details/6d27cded-c397-4fbc-9241-eb37a48165aa"
+}

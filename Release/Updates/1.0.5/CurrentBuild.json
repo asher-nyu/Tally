@@ -1,0 +1,10 @@
+{
+  "version": "1.0.5",
+  "build": "27",
+  "platform": "macOS",
+  "status": "Waiting for Review",
+  "verification": "/Users/asherbloom/Downloads/Tally/Release/Updates/1.0.5/Build27/Verification.json",
+  "submissionReceipt": "/Users/asherbloom/Downloads/Tally/Release/Updates/1.0.5/Build27/SubmissionReceipt.json",
+  "betaCleanupComplete": true,
+  "updatedAtUTC": "2026-10-13T18:15:16.431691+00:00"
+}

@@ -1,0 +1,26 @@
+{
+  "recordedAtUTC": "2026-10-13T17:49:36.823585+00:00",
+  "version": "1.0.5",
+  "build": "27",
+  "allowedFile": "Tests/UI/TallyLaunchSettingsTests.swift",
+  "changedFiles": [
+    "Tests/UI/TallyLaunchSettingsTests.swift"
+  ],
+  "oldSHA256": "9620009ca63da12a53f1018baa55c0539a4320dbd60fff4728d4faf83d92f230",
+  "newSHA256": "f628ad589be14695251f66abf10cc5d5a94034f81c76abb4c83f47ae9db02d86",
+  "reason": "Correct only the native File menu UI-test helper: XCTest labels are empty and the isolated NSRecentDocumentsLimit=0 fixture omits Open Recent both before and after the patch. Root reviewed identical native menu titles/action IDs and authorized replacing label-prefix checks with existing public action identifiers, using openDocument: and cropping the actual menu. All other source/test/project files remain unchanged.",
+  "reviewEvidencePath": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/Distribution/QAOnlyCorrectionReview.json",
+  "reviewEvidenceSHA256": "233081d6ebbc813546ac30bef6a293c22124dea49ad0ae879840c569b83792ea",
+  "originalArchiveSourceManifestPath": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/FinalFrozenSourceHashes.json",
+  "originalArchiveSourceManifestSHA256": "fb2fcc535906d24da72d686516524d7ab342157b45f164dd039e6359dd9cde5c",
+  "correctedQASourceManifestPath": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/CorrectedQASourceHashes.json",
+  "correctedQASourceManifestSHA256": "e929b1c0ec6bba99a2bd8512f78f0a55107febe663384afcf80ac4fcf8afec11",
+  "archiveProductionSourceManifestPath": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/ArchiveProductionSourceHashes.json",
+  "archiveProductionSourceManifestSHA256": "d25f5f117fea71b7fecab06570ff0f008b33c057202fa1a0842092cebde7dc7c",
+  "allProductionAndOtherFrozenFilesUnchanged": true,
+  "originalArchiveAndPackageNotRebuilt": true,
+  "fullQAAndArchiveSourceManifestsDifferOnlyInNamedUITest": true,
+  "originalTestPreservedPath": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/TestCorrectionEvidence/OriginalTallyLaunchSettingsTests.swift",
+  "diffPath": "/Users/asherbloom/Documents/Codex/Tally App Review Investigation 2026-10-13/TestCorrectionEvidence/UIOnlyCorrection.diff",
+  "gitAccessed": false
+}

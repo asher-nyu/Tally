@@ -1,0 +1,60 @@
+{
+  "version": "1.0.5",
+  "build": "26",
+  "scope": "macOS last-window automatic quit",
+  "unitTests": {
+    "passed": 259,
+    "failed": 0,
+    "suites": 19,
+    "result": "Passed",
+    "resultBundle": "FinalMacUnitTests.xcresult",
+    "log": "FinalMacUnitTests.log"
+  },
+  "uiTests": {
+    "passed": 10,
+    "failed": 0,
+    "result": "Passed",
+    "resultBundle": "FinalMacWindowTests.xcresult",
+    "log": "FinalMacWindowTests.log",
+    "coverage": [
+      "Initial native file-browser Cancel quits without an open document",
+      "Last document closes and app quits; next launch reopens remembered file",
+      "Closing one of two documents keeps app open; closing last quits",
+      "Excess amount precision is rejected, committed edit survives immediate final close, untouched file remains identical, next launch shows edited amount",
+      "Missing last file falls back to browser without creating a file",
+      "Existing recent document is adopted and remembered on upgrade",
+      "Privacy and Support window keeps app running until it closes",
+      "Renamed last file is located through bookmark",
+      "Settings window keeps app running until it closes",
+      "Keyboard shortcut and menu Settings choice persist across relaunch; browser Cancel then quits"
+    ]
+  },
+  "iOSBoundaryCompile": {
+    "result": "Build succeeded",
+    "log": "FinalIOSSimulatorCompile.log",
+    "simulatorBooted": false,
+    "appInstalled": false
+  },
+  "sourceMatch": {
+    "filesCompared": 97,
+    "originalMismatch": [],
+    "workspaceMismatch": []
+  },
+  "visualReview": {
+    "reviewedActualUITestCaptures": [
+      "FinalMacWindowAttachments/B618EE12-2FFF-4B48-BF87-3624C2512410.png",
+      "FinalMacWindowAttachments/F244238B-8745-4021-893A-5D05C32713C1.png",
+      "FinalMacWindowAttachments/7308A321-15DF-496B-9C21-0188C944BDFF.png"
+    ],
+    "observations": [
+      "Privacy remains visible with native Done control and no document window",
+      "Settings remains visible with last-used preference and no document window",
+      "Relaunched fictional document displays saved $234.56 correctly"
+    ]
+  },
+  "initialHarnessDiagnostic": "InitialUIHarnessDiagnostics.json",
+  "productionFilesChangedByVerificationAgent": false,
+  "gitAccessed": false,
+  "personalDataUsed": false,
+  "productScreenshotsTouched": false
+}

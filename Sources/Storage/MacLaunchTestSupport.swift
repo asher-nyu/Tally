@@ -41,7 +41,7 @@ final class MacLaunchTestSupport: NSObject {
             if manager.fileExists(atPath: root.path) {
                 try validate(root, session: session)
                 // A regression may create an unexpected file. Preserve that evidence.
-                let allowed = Set([".test-owner", "Launch-A.tally", "Launch-B.tally", "Renamed-A.tally"])
+                let allowed = Set([".test-owner", "Launch-A.tally", "Launch-B.tally", "Renamed-A.tally", "Cash Flow.tally", "Cash Flow 2.tally"])
                 let contents = try manager.contentsOfDirectory(atPath: root.path)
                 guard Set(contents).isSubset(of: allowed) else { throw FixtureError.unexpectedFiles }
                 try manager.removeItem(at: root)
