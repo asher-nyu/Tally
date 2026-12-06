@@ -2,7 +2,7 @@ import Foundation
 
 /// Describes a schedule, without implying that money has already changed hands.
 struct ExpenseScheduleDescription {
-    let date: String
+    let date: String?
     let occurrenceCount: String?
     let showsOccurrenceCount: Bool
 
@@ -22,7 +22,9 @@ struct ExpenseScheduleDescription {
             occurrenceCount = "\(count) \(count == 1 ? "payment" : "payments") this \(period.kind.unit)"
         }
 
-        if let nextDate = period.rowDate(for: expense) {
+        if expense.recurrence == .noSetSchedule {
+            date = nil
+        } else if let nextDate = period.rowDate(for: expense) {
             date = CashFlowPeriod.calendar.isDate(nextDate, inSameDayAs: period.today)
                 ? "Today"
                 : CashFlowPeriod.format(nextDate, style: .dateTime.month(.abbreviated).day())

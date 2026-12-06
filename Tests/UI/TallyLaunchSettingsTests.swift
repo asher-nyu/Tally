@@ -63,7 +63,13 @@ final class TallyLaunchSettingsTests: XCTestCase {
         closeWindow(containing: picker)
         assertRunning()
 
-        app.menuBars.menuBarItems["Tally"].click()
+        #if DEBUG
+        let applicationMenu = app.menuBars.menuBarItems["Tally Beta"]
+        #else
+        let applicationMenu = app.menuBars.menuBarItems["Tally"]
+        #endif
+        XCTAssertTrue(applicationMenu.waitForExistence(timeout: 5))
+        applicationMenu.click()
         let settings = app.menuItems["Settings…"].firstMatch
         XCTAssertTrue(settings.waitForExistence(timeout: 5))
         settings.click()

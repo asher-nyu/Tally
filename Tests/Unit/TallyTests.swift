@@ -329,6 +329,65 @@ nonisolated struct TallyTests {
         #expect(Ledger(expenses: [entry]).totals(inYearContaining: date(2026, 1, 1), calendar: calendar()).expenseMinor == 1_212)
     }
 
+    @Test func noSetScheduleRetainsPricesWithoutCreatingOccurrencesOrReminders() throws {
+        let entries = [
+            Expense(merchant: "Fictional service", amountMinor: 2_178, category: .services, recurrence: .noSetSchedule),
+            Expense(merchant: "Fictional store", category: .shopping, recurrence: .noSetSchedule),
+            Expense(merchant: "Fictional freelance work", amountMinor: 500, kind: .income, recurrence: .noSetSchedule),
+            Expense(merchant: "Fictional tips", kind: .income, recurrence: .noSetSchedule)
+        ]
+        let ledger = Ledger(expenses: entries)
+        #expect(try LedgerCodec.decode(LedgerCodec.encode(ledger)) == ledger)
+        for when in [date(2026, 12, 31), date(2027, 1, 1)] {
+            for entry in entries {
+                #expect(entry.nextDue(onOrAfter: when, calendar: calendar()) == nil)
+                #expect(entry.occurrences(inMonthContaining: when, calendar: calendar()).isEmpty)
+                #expect(entry.occurrences(inYearContaining: when, calendar: calendar()).isEmpty)
+            }
+            #expect(ledger.totals(inMonthContaining: when, calendar: calendar()) == PeriodTotals())
+            #expect(ledger.totals(inYearContaining: when, calendar: calendar()) == PeriodTotals())
+            #expect(ReminderPlanner.plan(for: ledger, now: when, calendar: calendar()).reminders.isEmpty)
+        }
+    }
+
+    @Test func noSetScheduleRejectsIncompatibleScheduleFields() {
+        let entry = Expense(merchant: "Fictional service", recurrence: .noSetSchedule)
+        var invalid = entry
+        invalid.billingDay = 1
+        #expect(throws: LedgerError.invalidSchedule) { try LedgerCodec.validate(Ledger(expenses: [invalid])) }
+        invalid = entry
+        invalid.anchorDate = ScheduleDate(year: 2026, month: 12, day: 5)
+        #expect(throws: LedgerError.invalidSchedule) { try LedgerCodec.validate(Ledger(expenses: [invalid])) }
+        invalid = entry
+        invalid.customRecurrence = CustomRecurrence()
+        #expect(throws: LedgerError.invalidCustomRecurrence) { try LedgerCodec.validate(Ledger(expenses: [invalid])) }
+        invalid = entry
+        invalid.reminder = PaymentReminder()
+        #expect(throws: LedgerError.invalidReminder) { try LedgerCodec.validate(Ledger(expenses: [invalid])) }
+    }
+
+    @Test func documentVersionReflectsTheValuesOlderAppsCanRead() throws {
+        func savedVersion(_ ledger: Ledger) throws -> Int? {
+            let root = try #require(JSONSerialization.jsonObject(with: LedgerCodec.encode(ledger)) as? [String: Any])
+            return root["formatVersion"] as? Int
+        }
+        let oldFile = Data(#"{"formatVersion":6,"id":"11111111-1111-1111-1111-111111111111","currencyCode":"USD","expenses":[{"id":"22222222-2222-2222-2222-222222222222","merchant":"Fictional bus pass","amountMinor":1000,"category":"transport","notes":"","kind":"expense","recurrence":"monthly"}]}"#.utf8)
+        let ledger = try LedgerCodec.decode(oldFile)
+        #expect(ledger.expenses[0].category == .transport)
+        #expect(ledger.expenses[0].category.title == "Transportation")
+        #expect(ledger.expenses[0].category.rawValue == "transport")
+        #expect(try savedVersion(ledger) == 6)
+        for entry in [
+            Expense(merchant: "Fictional service", category: .services),
+            Expense(merchant: "Fictional store", category: .shopping),
+            Expense(merchant: "Fictional purchase", recurrence: .noSetSchedule)
+        ] {
+            let updated = Ledger(expenses: [entry])
+            #expect(try savedVersion(updated) == 7)
+            #expect(try LedgerCodec.decode(LedgerCodec.encode(updated)) == updated)
+        }
+    }
+
     @Test func mixedSchedulesHaveExactPeriodTotalsAndVariableOccurrenceCounts() {
         let ledger = Ledger(expenses: [
             Expense(merchant: "Fictional monthly bill", amountMinor: 10_001),

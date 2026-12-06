@@ -10,8 +10,8 @@ Tally brings income, expenses, and their timing into one clear view on iPhone, i
 
 - **Monthly and annual views.** Review scheduled income, expenses, and net cash flow for the current period or another month or year.
 - **Flexible schedules.** Organize monthly bills, income every two weeks, annual subscriptions, bonuses, and one-time income or expenses. Custom schedules support repeat intervals, selected weekdays and dates, weekday patterns, and optional end dates.
-- **Fixed and variable amounts.** Keep fixed and variable income and expenses together. Totals include fixed amounts, with variable amounts clearly identified and excluded.
-- **Income and expense reminders.** Choose a reminder time, advance notice, and sound for each income or expense. Ripple is the default. Choose Ripple, Pebble, Glow, Lift, Signal, or None. Selecting a sound plays its preview each time, even when it is already selected; None stops playback and keeps the notification silent.
+- **Fixed and variable amounts.** Keep fixed and variable income and expenses together. Totals include fixed amounts on scheduled dates or once per month for monthly entries with a variable date. Choose **No set schedule** to keep a price or variable expense on the list without adding a forecast or reminder.
+- **Income and expense reminders.** Choose a reminder time, advance notice, and sound for entries with a scheduled date. Ripple is the default. Choose Ripple, Pebble, Glow, Lift, Signal, or None. Selecting a sound plays its preview each time, even when it is already selected; None stops playback and keeps the notification silent.
 - **Provider websites.** Save a website with income or an expense and open it from the app or its reminder.
 - **Native controls.** Search, filter, and sort your finances with layouts adapted to each device, system light and dark appearance, and accessibility text sizing.
 - **A familiar start.** Open the last used file by default, or choose the file browser in Settings. On Mac, use Tally → Settings or press Command–Comma. On iPhone and iPad, open the … menu from the file browser or an open file. Each device keeps its own launch preference. On Mac, Tally quits when its last window closes. Opening Tally again follows the selected launch preference.
@@ -30,9 +30,13 @@ open Tally.xcodeproj
 
 In Xcode, select the **Tally** scheme and choose **My Mac** or an installed iPhone or iPad simulator. Select your Apple Developer team in **Signing & Capabilities**, then run the app.
 
-For iCloud development, provision an iCloud Documents container under your team. The project uses the bundle identifier `com.asherbloom.Tally` and the container `iCloud.com.asherbloom.Tally`. If you use different identifiers, update the Xcode signing settings, `Sources/Tally.entitlements`, `Sources/Tally-macOS.entitlements`, `Sources/Info.plist`, and the container identifier in `Sources/Storage/CloudDocuments.swift` together.
+Debug builds **Tally Beta.app** with the bundle identifier `com.asherbloom.Tally.local`. Its indigo icon keeps Tally’s folded shapes and uses a periwinkle accent. The local Mac install lives at `~/Applications/Tally Beta.app`. Release builds **Tally.app** with the green icon and bundle identifier `com.asherbloom.Tally`.
+
+Both builds use the same iCloud Documents container, `iCloud.com.asherbloom.Tally`. Each bundle identifier needs a provisioning profile with access to that container. If you use different identifiers, update the Xcode signing settings, `Sources/Tally.entitlements`, `Sources/Tally-macOS.entitlements`, `Sources/Info.plist`, and the container identifier in `Sources/Storage/CloudDocuments.swift` together.
 
 ## Files and privacy
+
+Documents that use **No set schedule**, **Services**, or **Shopping** require file format 7. Update Tally on each device that opens these documents. Existing Transportation entries keep their category when you update.
 
 A `.tally` file stores income, expenses, currency, schedules, provider websites, and reminder preferences. New files use the name **Cash Flow.tally** and default to **iCloud Drive → Tally** when iCloud Drive is available. You can choose another location through the native file controls. Apple handles synchronization of files saved in iCloud Drive across devices signed into the same Apple Account.
 

@@ -240,7 +240,7 @@ nonisolated enum ReminderPlanner {
                     patterns.append(.init(suffix: "repeat.custom.yearly.\(match.month!).\(match.day!)", components: match))
                 }
             }
-        case .everyTwoWeeks, .oneTime:
+        case .everyTwoWeeks, .oneTime, .noSetSchedule:
             return nil
         }
 

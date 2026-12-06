@@ -26,7 +26,7 @@ nonisolated enum LedgerError: Error, LocalizedError, Equatable, Sendable {
 }
 
 nonisolated enum LedgerCodec {
-    static let currentFormatVersion = 6
+    static let currentFormatVersion = 7
     static let maximumFileBytes = 10 * 1_024 * 1_024
     static let maximumExpenseCount = 10_000
     static let maximumMerchantLength = 160
@@ -37,7 +37,15 @@ nonisolated enum LedgerCodec {
         try validate(ledger)
         let encoder = JSONEncoder()
         encoder.outputFormatting = [.prettyPrinted, .sortedKeys, .withoutEscapingSlashes]
-        let data = try encoder.encode(ledger)
+        // Keep documents using only version-six values readable on devices
+        // that haven't updated yet. New enum values require the version gate.
+        var document = ledger
+        if !ledger.expenses.contains(where: {
+            $0.recurrence == .noSetSchedule || $0.category == .services || $0.category == .shopping
+        }) {
+            document.formatVersion = 6
+        }
+        let data = try encoder.encode(document)
         guard data.count <= maximumFileBytes else { throw LedgerError.fileTooLarge }
         return data
     }
@@ -60,6 +68,7 @@ nonisolated enum LedgerCodec {
         // changing entries. Version four added optional websites; version five
         // added opt-in reminders without enabling them in existing documents.
         // Version six adds a sound choice, retaining the default for old reminders.
+        // Version seven adds an undated schedule and two expense categories.
         ledger.formatVersion = currentFormatVersion
         try validate(ledger)
         return ledger
@@ -77,8 +86,7 @@ nonisolated enum LedgerCodec {
             if let amount = expense.amountMinor, !(0...maximumAmountMinor).contains(amount) { throw LedgerError.amountOutOfRange }
             if let day = expense.billingDay, !(1...31).contains(day) { throw LedgerError.invalidBillingDay }
             if let anchor = expense.anchorDate, !anchor.isValid { throw LedgerError.invalidSchedule }
-            if expense.recurrence != .monthly && expense.anchorDate == nil { throw LedgerError.invalidSchedule }
-            if expense.recurrence == .monthly && expense.anchorDate != nil { throw LedgerError.invalidSchedule }
+            guard expense.recurrence.requiresAnchorDate == (expense.anchorDate != nil) else { throw LedgerError.invalidSchedule }
             if expense.recurrence != .monthly && expense.billingDay != nil { throw LedgerError.invalidSchedule }
             if expense.recurrence == .custom {
                 guard let rule = expense.customRecurrence, let anchor = expense.anchorDate,
@@ -87,7 +95,7 @@ nonisolated enum LedgerCodec {
             guard expense.notes.count <= maximumNotesLength else { throw LedgerError.notesTooLong }
             _ = try ProviderLink.normalizeWebsite(expense.websiteLink)
             if let reminder = expense.reminder {
-                guard reminder.isValid, expense.recurrence != .monthly || expense.billingDay != nil else { throw LedgerError.invalidReminder }
+                guard reminder.isValid, expense.anchorDate != nil || expense.billingDay != nil else { throw LedgerError.invalidReminder }
             }
         }
     }

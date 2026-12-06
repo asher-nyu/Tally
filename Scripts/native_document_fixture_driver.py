@@ -18,7 +18,7 @@ import time
 import uuid
 
 
-CACHE = Path.home() / "Library/Containers/com.asherbloom.Tally/Data/Library/Caches"
+CACHE = Path.home() / "Library/Containers/com.asherbloom.Tally.local/Data/Library/Caches"
 TRASH = Path.home() / ".Trash"
 MARKER = CACHE / ".tally-native-fixture-driver.json"
 PREFIX = "TallyNativeDocumentTests-"

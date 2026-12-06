@@ -149,7 +149,7 @@ struct ExpenseEditorView: View {
                         }
                         .accessibilityIdentifier("expenseBillingDayPicker")
                         #endif
-                    } else {
+                    } else if recurrence.requiresAnchorDate {
                         ScheduleDatePicker(scheduleDateTitle, selection: $anchorDate,
                                            identifier: "entryAnchorDatePicker")
                     }
@@ -199,14 +199,14 @@ struct ExpenseEditorView: View {
                 } header: {
                     sectionHeading(amountTitle)
                 } footer: {
-                    if amountKind == .variable {
-                        supportingText("Variable amounts stay visible and are excluded from totals.")
-                    } else if let amountError {
+                    if amountKind == .fixed, let amountError {
                         Text(amountError)
                             .font(.footnote)
                             .foregroundStyle(.red)
                             .fixedSize(horizontal: false, vertical: true)
-                    } else {
+                    } else if recurrence != .noSetSchedule && amountKind == .variable {
+                        supportingText("Variable amounts stay visible and are excluded from totals.")
+                    } else if recurrence != .noSetSchedule {
                         supportingText(recurrence == .monthly && billingDay == 0
                              ? "Counted once per month, even when the date varies."
                              : "The full amount is counted on each scheduled date.")
@@ -239,15 +239,17 @@ struct ExpenseEditorView: View {
                         supportingText("Optional. Add a website for quick access.")
                     }
                 }
-                ReminderSection(
-                    isEnabled: $reminderEnabled,
-                    daysBefore: $reminderDaysBefore,
-                    time: $reminderTime,
-                    sound: $reminderSound,
-                    needsPaymentDate: reminderNeedsPaymentDate,
-                    permissionDenied: NotificationCoordinator.shared.authorizationStatus == .denied
-                ) {
-                    Task { _ = await NotificationSettingsOpener.open() }
+                if recurrence != .noSetSchedule {
+                    ReminderSection(
+                        isEnabled: $reminderEnabled,
+                        daysBefore: $reminderDaysBefore,
+                        time: $reminderTime,
+                        sound: $reminderSound,
+                        needsPaymentDate: reminderNeedsPaymentDate,
+                        permissionDenied: NotificationCoordinator.shared.authorizationStatus == .denied
+                    ) {
+                        Task { _ = await NotificationSettingsOpener.open() }
+                    }
                 }
             }
             .formStyle(.grouped)
@@ -405,7 +407,7 @@ struct ExpenseEditorView: View {
         case .everyTwoWeeks: "Amount every 2 weeks"
         case .annual: "Annual amount"
         case .oneTime: "One-time amount"
-        case .custom: "Amount"
+        case .custom, .noSetSchedule: "Amount"
         }
     }
 
@@ -431,6 +433,8 @@ struct ExpenseEditorView: View {
             "Counted once, on this date."
         case .custom:
             "Repeats on matching dates from the start date. The full amount is included on each scheduled date."
+        case .noSetSchedule:
+            "This entry stays in your list and is excluded from monthly and yearly totals."
         }
     }
 
@@ -449,7 +453,7 @@ struct ExpenseEditorView: View {
     }
 
     private var preparedReminder: PaymentReminder? {
-        guard reminderEnabled else { return nil }
+        guard reminderEnabled, recurrence != .noSetSchedule else { return nil }
         let time = CashFlowPeriod.calendar.dateComponents([.hour, .minute], from: reminderTime)
         return PaymentReminder(
             daysBefore: reminderDaysBefore,
@@ -466,7 +470,7 @@ struct ExpenseEditorView: View {
         !reminderNeedsPaymentDate &&
         (preparedReminder?.isValid ?? true) &&
         (recurrence != .custom || customRecurrence?.isValid(anchor: ScheduleDate(date: anchorDate, calendar: CashFlowPeriod.calendar)) == true) &&
-        (recurrence == .monthly || ScheduleDate(date: anchorDate, calendar: CashFlowPeriod.calendar).isValid) &&
+        (preparedAnchorDate?.isValid ?? true) &&
         (amountKind == .variable || parsedAmount != nil)
     }
 
@@ -478,10 +482,18 @@ struct ExpenseEditorView: View {
         category != (existingExpense?.category ?? .other) ||
         recurrence != (existingExpense?.recurrence ?? .monthly) ||
         (recurrence == .custom && customRecurrence != existingExpense?.customRecurrence) ||
-        (recurrence != .monthly && ScheduleDate(date: anchorDate, calendar: CashFlowPeriod.calendar) != existingExpense?.anchorDate) ||
-        billingDay != (existingExpense?.billingDay ?? 0) ||
+        preparedAnchorDate != existingExpense?.anchorDate ||
+        preparedBillingDay != existingExpense?.billingDay ||
         amountText != Money.inputString(existingExpense?.amountMinor, currencyCode: currencyCode) ||
         amountKind != (existingExpense?.amountMinor == nil && existingExpense != nil ? .variable : .fixed)
+    }
+
+    private var preparedAnchorDate: ScheduleDate? {
+        recurrence.requiresAnchorDate ? ScheduleDate(date: anchorDate, calendar: CashFlowPeriod.calendar) : nil
+    }
+
+    private var preparedBillingDay: Int? {
+        recurrence == .monthly && billingDay > 0 ? billingDay : nil
     }
 
     private func save() async {
@@ -489,19 +501,19 @@ struct ExpenseEditorView: View {
         isSaving = true
         defer { isSaving = false }
         focusedField = nil
-        if reminderEnabled {
+        if preparedReminder != nil {
             _ = await NotificationCoordinator.shared.requestPermission()
         }
         onSave(Expense(
             id: existingExpense?.id ?? UUID(),
             merchant: merchant.trimmingCharacters(in: .whitespacesAndNewlines),
             amountMinor: amountKind == .fixed ? parsedAmount : nil,
-            billingDay: recurrence == .monthly && billingDay != 0 ? billingDay : nil,
+            billingDay: preparedBillingDay,
             category: kind == .income ? .income : category,
             notes: existingExpense?.notes ?? "",
             kind: kind,
             recurrence: recurrence,
-            anchorDate: recurrence == .monthly ? nil : ScheduleDate(date: anchorDate, calendar: CashFlowPeriod.calendar),
+            anchorDate: preparedAnchorDate,
             customRecurrence: recurrence == .custom ? customRecurrence : nil,
             websiteLink: try? ProviderLink.normalizeWebsite(websiteText),
             reminder: preparedReminder

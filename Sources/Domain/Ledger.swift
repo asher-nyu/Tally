@@ -8,7 +8,7 @@ nonisolated enum EntryKind: String, Codable, CaseIterable, Identifiable, Sendabl
 }
 
 nonisolated enum Recurrence: String, Codable, CaseIterable, Identifiable, Sendable {
-    case monthly, everyTwoWeeks, annual, oneTime, custom
+    case monthly, everyTwoWeeks, annual, oneTime, noSetSchedule, custom
 
     var id: String { rawValue }
     var title: String {
@@ -17,7 +17,15 @@ nonisolated enum Recurrence: String, Codable, CaseIterable, Identifiable, Sendab
         case .everyTwoWeeks: "Every two weeks"
         case .annual: "Annually"
         case .oneTime: "One time"
+        case .noSetSchedule: "No set schedule"
         case .custom: "Custom…"
+        }
+    }
+
+    var requiresAnchorDate: Bool {
+        switch self {
+        case .monthly, .noSetSchedule: false
+        case .everyTwoWeeks, .annual, .oneTime, .custom: true
         }
     }
 }
@@ -67,7 +75,7 @@ nonisolated struct ScheduleDate: Codable, Equatable, Hashable, Sendable {
 }
 
 nonisolated enum ExpenseCategory: String, Codable, CaseIterable, Identifiable, Sendable {
-    case housing, utilities, subscriptions, food, transport, health, income, other
+    case housing, utilities, subscriptions, food, transport, health, services, shopping, income, other
 
     var id: String { rawValue }
 
@@ -77,8 +85,10 @@ nonisolated enum ExpenseCategory: String, Codable, CaseIterable, Identifiable, S
         case .utilities: "Utilities"
         case .subscriptions: "Subscriptions"
         case .food: "Food"
-        case .transport: "Transport"
+        case .transport: "Transportation"
         case .health: "Health"
+        case .services: "Services"
+        case .shopping: "Shopping"
         case .income: "Income"
         case .other: "Other"
         }
@@ -92,6 +102,8 @@ nonisolated enum ExpenseCategory: String, Codable, CaseIterable, Identifiable, S
         case .food: "fork.knife"
         case .transport: "car"
         case .health: "heart"
+        case .services: "wrench.and.screwdriver"
+        case .shopping: "bag"
         case .income: "arrow.down.left"
         case .other: "square.grid.2x2"
         }
@@ -167,6 +179,7 @@ nonisolated struct Expense: Identifiable, Codable, Equatable, Sendable {
             guard let anchorDate, let firstDate = anchorDate.date(calendar: calendar) else { return nil }
             switch recurrence {
             case .monthly: break
+            case .noSetSchedule: return nil
             case .custom:
                 return customRecurrence?.nextDue(onOrAfter: today, anchor: anchorDate, calendar: calendar)
             case .oneTime:
@@ -272,7 +285,7 @@ nonisolated struct Ledger: Codable, Equatable, Sendable {
     var currencyCode: String
     var expenses: [Expense]
 
-    init(formatVersion: Int = 6, id: UUID = UUID(), currencyCode: String = "USD", expenses: [Expense] = []) {
+    init(formatVersion: Int = LedgerCodec.currentFormatVersion, id: UUID = UUID(), currencyCode: String = "USD", expenses: [Expense] = []) {
         self.formatVersion = formatVersion
         self.id = id
         self.currencyCode = currencyCode

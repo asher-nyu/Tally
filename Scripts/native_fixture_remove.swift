@@ -41,7 +41,7 @@ func validateRestorePath(_ path: String, source: URL) throws -> URL {
     let destination = URL(fileURLWithPath: path).standardizedFileURL
     let root = destination.deletingLastPathComponent()
     let cache = FileManager.default.homeDirectoryForCurrentUser.appendingPathComponent(
-        "Library/Containers/com.asherbloom.Tally/Data/Library/Caches", isDirectory: true
+        "Library/Containers/com.asherbloom.Tally.local/Data/Library/Caches", isDirectory: true
     ).standardizedFileURL
     let prefix = "TallyNativeDocumentTests-"
     guard root.deletingLastPathComponent() == cache,

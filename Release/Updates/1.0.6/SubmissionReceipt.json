@@ -1,0 +1,36 @@
+{
+  "name": "Tally: Cash Flow",
+  "appId": "6816792539",
+  "bundleIdentifier": "com.asherbloom.Tally",
+  "version": "1.0.6",
+  "build": "28",
+  "whatsNew": "Bug fixes and improvements.",
+  "platforms": {
+    "iOS": {
+      "platform": "iPhone and iPad",
+      "buildUploadId": "01475e38-5d2f-4134-81c1-9a1b7d87b64a",
+      "submissionId": "7dd901bd-ced4-4a46-9986-94996935f63e",
+      "appStoreConnectURL": "https://appstoreconnect.apple.com/apps/6816792539/distribution/reviewsubmissions/details/7dd901bd-ced4-4a46-9986-94996935f63e",
+      "status": "Waiting for Review",
+      "confirmation": "1 Item Submitted",
+      "verifiedAt": "2026-12-05T20:37:47.012Z",
+      "automaticReleaseAfterApproval": true
+    },
+    "macOS": {
+      "platform": "Mac",
+      "buildUploadId": "e315bf9a-6067-45d2-9d02-aa90d1f2611f",
+      "submissionId": "c77c9caf-43a6-4c84-adfc-60bad1b51727",
+      "appStoreConnectURL": "https://appstoreconnect.apple.com/apps/6816792539/distribution/reviewsubmissions/details/c77c9caf-43a6-4c84-adfc-60bad1b51727",
+      "status": "Waiting for Review",
+      "confirmation": "1 Item Submitted",
+      "verifiedAt": "2026-12-05T20:36:58.170Z",
+      "automaticReleaseAfterApproval": true
+    }
+  },
+  "archiveDirectory": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-12-05/Tally 1.0.6 Build 28",
+  "betaCleanupComplete": true,
+  "cleanupVerification": "InstallationCleanupVerification.json",
+  "betaCleanupVerifiedAt": "2026-12-05T20:38:34.432435+00:00",
+  "defaultDocumentHandlerAfterCleanup": "com.asherbloom.Tally",
+  "finalStoreStatusVerifiedAt": "2026-12-05T20:38:52.454422+00:00"
+}

@@ -14,7 +14,7 @@ nonisolated struct PaymentReminderTests {
             Expense(merchant: "Fictional income", billingDay: 1, kind: .income)
         ])
         #expect(try LedgerCodec.decode(LedgerCodec.encode(ledger)) == ledger)
-        #expect(ledger.formatVersion == 6)
+        #expect(ledger.formatVersion == LedgerCodec.currentFormatVersion)
     }
 
     @Test func soundMenuContainsExactlyFiveTonesAndSilenceInProductOrder() {
@@ -56,7 +56,7 @@ nonisolated struct PaymentReminderTests {
         #expect(rewritten["sound"] as? String == fixture.rewritten)
     }
 
-    @Test(arguments: [1, 2, 3, 4, 5])
+    @Test(arguments: [1, 2, 3, 4, 5, 6])
     func olderFormatsNeverEnableReminders(_ version: Int) throws {
         let original = Ledger(expenses: [Expense(merchant: "Fictional bill", amountMinor: 123, billingDay: 15)])
         var json = try #require(JSONSerialization.jsonObject(with: LedgerCodec.encode(original)) as? [String: Any])
@@ -64,14 +64,14 @@ nonisolated struct PaymentReminderTests {
         let upgraded = try LedgerCodec.decode(JSONSerialization.data(withJSONObject: json))
         #expect(upgraded == original)
         #expect(upgraded.expenses[0].reminder == nil)
-        #expect(upgraded.formatVersion == 6)
+        #expect(upgraded.formatVersion == LedgerCodec.currentFormatVersion)
     }
 
     @Test func versionFiveRemindersWithoutSoundUseRipple() throws {
         let data = Data(#"{"formatVersion":5,"id":"11111111-1111-1111-1111-111111111111","currencyCode":"USD","expenses":[{"id":"22222222-2222-2222-2222-222222222222","merchant":"Fictional bill","amountMinor":1200,"billingDay":15,"category":"other","notes":"","reminder":{"daysBefore":2,"hour":10,"minute":30}}]}"#.utf8)
         let migrated = try LedgerCodec.decode(data)
         let reminder = try #require(migrated.expenses.first?.reminder)
-        #expect(migrated.formatVersion == 6)
+        #expect(migrated.formatVersion == LedgerCodec.currentFormatVersion)
         #expect(reminder == PaymentReminder(daysBefore: 2, hour: 10, minute: 30, sound: .ripple))
         #expect(try LedgerCodec.decode(LedgerCodec.encode(migrated)) == migrated)
     }

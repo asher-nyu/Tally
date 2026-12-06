@@ -198,6 +198,40 @@ final class TallyUITests: XCTestCase {
         XCTAssertEqual(entryRows(in: app).count, 1, "Website changes must update the existing entry.")
     }
 
+    func testNoSetScheduleKeepsFixedAndVariableEntriesWithoutDatesOrReminders() throws {
+        let app = launchIsolatedApp()
+        addEntry(in: app, merchant: "Barber visit", amount: "21.78")
+        let haircut = row(in: app, merchant: "Barber visit")
+        activate(haircut)
+        selectMenuOption("Services", in: "expenseCategoryPicker", app: app)
+        selectMenuOption("No set schedule", in: "entryFrequencyPicker", app: app)
+        for identifier in ["entryAnchorDatePicker", "expenseBillingDayPicker", "entryReminderToggle"] {
+            XCTAssertFalse(app.descendants(matching: .any).matching(identifier: identifier).firstMatch.exists)
+        }
+        saveEditor(in: app)
+        expect(haircut, toMatch: "label CONTAINS %@", "Services, $21.78, No set schedule")
+        expect(app.descendants(matching: .any).matching(identifier: "fixedMonthlyTotal").firstMatch,
+               toMatch: "label CONTAINS %@", "$0.00")
+
+        activate(app.buttons["addExpenseButton"])
+        replaceText(in: app.textFields["expenseMerchantField"], with: "Corner shop")
+        selectMenuOption("Shopping", in: "expenseCategoryPicker", app: app)
+        selectMenuOption("No set schedule", in: "entryFrequencyPicker", app: app)
+        selectSegment("Variable", in: "expenseAmountKindPicker", app: app)
+        saveEditor(in: app)
+        let shop = row(in: app, merchant: "Corner shop")
+        expect(shop, toMatch: "label CONTAINS %@", "Shopping, Variable, No set schedule")
+        XCTAssertEqual(entryRows(in: app).count, 2)
+
+        activate(shop)
+        selectMenuOption("Transportation", in: "expenseCategoryPicker", app: app)
+        selectMenuOption("One time", in: "entryFrequencyPicker", app: app)
+        XCTAssertTrue(app.descendants(matching: .any).matching(identifier: "entryAnchorDatePicker")
+            .firstMatch.waitForExistence(timeout: 5))
+        saveEditor(in: app)
+        expect(shop, toMatch: "label CONTAINS %@", "Transportation, Variable, One time")
+    }
+
     func testReminderRequiresDatePersistsAndCancelsDraftChanges() throws {
         let app = launchIsolatedApp()
         activate(app.buttons["addExpenseButton"])

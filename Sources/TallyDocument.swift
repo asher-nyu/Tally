@@ -119,6 +119,10 @@ final class TallyDocument: Document {
 
 extension UTType {
     static var tallyDocument: UTType {
+        #if DEBUG
+        UTType(importedAs: "com.asherbloom.tally.document")
+        #else
         UTType(exportedAs: "com.asherbloom.tally.document")
+        #endif
     }
 }

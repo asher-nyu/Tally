@@ -1,0 +1,426 @@
+{
+  "reviewSubmission": {
+    "state": "Waiting for Review",
+    "iOS": "7dd901bd-ced4-4a46-9986-94996935f63e",
+    "macOS": "c77c9caf-43a6-4c84-adfc-60bad1b51727"
+  },
+  "startedUTC": "2026-12-05T20:38:03.014604+00:00",
+  "version": "1.0.6",
+  "build": "28",
+  "operations": [
+    {
+      "gracefullyQuitBetaPIDs": [
+        34030
+      ]
+    },
+    {
+      "uninstalledSimulator": "CFDD3BF1-14EB-4BAF-AB8C-81ED1E6A847E",
+      "bundleID": "com.asherbloom.TallyUITests.xctrunner"
+    },
+    {
+      "uninstalledSimulator": "CFDD3BF1-14EB-4BAF-AB8C-81ED1E6A847E",
+      "bundleID": "com.asherbloom.Tally"
+    },
+    {
+      "unregistered": "/Users/asherbloom/Applications/Tally Beta.app",
+      "status": 0,
+      "diagnostic": ""
+    },
+    {
+      "unregistered": "/private/tmp/tally-noschedule.uEuukgHw/mac/Build/Products/Release/Tally.app",
+      "status": 0,
+      "diagnostic": ""
+    },
+    {
+      "unregistered": "/private/tmp/tally-store-1205/mac/DerivedData/Build/Intermediates.noindex/ArchiveIntermediates/Tally/InstallationBuildProductsLocation/Applications/Tally.app",
+      "status": 0,
+      "diagnostic": ""
+    },
+    {
+      "removed": "/private/tmp/tally-store-1205/mobile/DerivedData/Build/Intermediates.noindex/ArchiveIntermediates/Tally/BuildProductsPath/Release-iphoneos/Tally.app"
+    },
+    {
+      "removed": "/private/tmp/tally-store-1205/mac/DerivedData/Build/Intermediates.noindex/ArchiveIntermediates/Tally/BuildProductsPath/Release/Tally.app"
+    },
+    {
+      "removed": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/T/XcodeDistPipeline.~~~ju7cIB/Root/Payload/Tally.app"
+    },
+    {
+      "removed": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/T/XcodeDistPipeline.~~~kY6lGt/Root/Applications/Tally.app"
+    },
+    {
+      "removed": "/private/tmp/tally-store-1205/mac/CheckPackage/com.asherbloom.Tally.pkg/Payload/Tally.app"
+    },
+    {
+      "removed": "/private/tmp/tally-store-1205/mac/CheckUploadPackage/com.asherbloom.Tally.pkg/Payload/Tally.app"
+    },
+    {
+      "removed": "/private/tmp/tally-store-1205/mobile/verify/Payload/Tally.app"
+    },
+    {
+      "removed": "/private/tmp/tally-store-1205/mobile/verify-upload/Payload/Tally.app"
+    },
+    {
+      "removed": "/private/tmp/tally-store-1205/mobile/Tally 1.0.6 iOS.xcarchive"
+    },
+    {
+      "removed": "/private/tmp/tally-store-1205/mac/Tally.xcarchive"
+    },
+    {
+      "removed": "/Users/asherbloom/Applications/Tally Beta.app"
+    },
+    {
+      "registered": "/Applications/Tally.app"
+    }
+  ],
+  "macArchiveRefresh": {
+    "archive": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-12-05/Tally 1.0.6 Build 28/macOS/Tally.xcarchive.zip",
+    "source": "/private/tmp/tally-store-1205/mac/Tally.xcarchive",
+    "previousSHA256": "e873fe278bbef6622994edf4049d64e0f146ff925905067921cf06e3554ea4c7",
+    "sha256": "f0169b423a8638313f2fae8969cc03e15038a6e572045217a11a9a354d410e0b",
+    "comparedFileCount": 17,
+    "comparedDirectoryCount": 14,
+    "verifiedAllMemberContentsAndOwnerModes": true,
+    "includesPostUploadMetadata": true
+  },
+  "alphaBefore": {
+    "path": "/Applications/Tally.app",
+    "id": "com.asherbloom.Tally",
+    "version": "1.0.5",
+    "build": "27",
+    "executableSHA256": "3325246cdb5e07f1f1091b33b2b6e8810b80a8ccfe0dc5f20d2985fb409a3a28",
+    "receiptSHA256": "590073085527d821ce42dfb0f8c8a0450ad06508462a149b46a45f884a21e47d",
+    "signedBy": "Apple Mac OS Application Signing"
+  },
+  "preserved": {
+    "macOS": {
+      "archive": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-12-05/Tally 1.0.6 Build 28/macOS/Tally.xcarchive.zip",
+      "archiveSHA256": "f0169b423a8638313f2fae8969cc03e15038a6e572045217a11a9a354d410e0b",
+      "verifiedMembers": [
+        "Info.plist",
+        "Products/Applications/Tally.app/Contents/Info.plist",
+        "Products/Applications/Tally.app/Contents/MacOS/Tally",
+        "dSYMs/Tally.app.dSYM/Contents/Resources/DWARF/Tally"
+      ],
+      "uploadedPackage": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-12-05/Tally 1.0.6 Build 28/macOS/Uploaded/Tally.pkg",
+      "uploadedSHA256": "eaa1606c3dfbe50d583f4310e4cb7a2c3bb70ca8002a117cffb78ad782eabc37"
+    },
+    "iOS": {
+      "archive": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-12-05/Tally 1.0.6 Build 28/iOS/Tally 1.0.6 (28) iOS.xcarchive.zip",
+      "archiveSHA256": "a67fb0cb3b6c2905168aff611291c5902fbbe61456a739b45ccd4673ae995d57",
+      "verifiedMembers": [
+        "Info.plist",
+        "Products/Applications/Tally.app/Info.plist",
+        "Products/Applications/Tally.app/Tally",
+        "dSYMs/Tally.app.dSYM/Contents/Resources/DWARF/Tally"
+      ],
+      "uploadedPackage": "/Users/asherbloom/Library/Developer/Xcode/Archives/2026-12-05/Tally 1.0.6 Build 28/iOS/Tally 1.0.6 (28) iOS.ipa",
+      "uploadedSHA256": "0f152c31104c875fb3759da16e011f417c7c7ebf75a59abe176d57ae77257631"
+    }
+  },
+  "beforeInventory": [
+    {
+      "path": "/Applications/Tally.app",
+      "id": "com.asherbloom.Tally",
+      "version": "1.0.5",
+      "build": "27",
+      "receipt": true,
+      "signature": [
+        "Authority=Apple Mac OS Application Signing",
+        "Authority=Apple Worldwide Developer Relations Certification Authority",
+        "Authority=Apple Root CA",
+        "TeamIdentifier=Q5VAMXPYZN"
+      ]
+    },
+    {
+      "path": "/Users/asherbloom/Applications/Tally Beta.app",
+      "id": "com.asherbloom.Tally.local",
+      "version": "1.0.5",
+      "build": "27",
+      "receipt": false,
+      "signature": [
+        "Authority=Apple Development: Asher  Bloom (54WN4S5QLB)",
+        "Authority=Apple Worldwide Developer Relations Certification Authority",
+        "Authority=Apple Root CA",
+        "TeamIdentifier=Q5VAMXPYZN"
+      ]
+    },
+    {
+      "path": "/Users/asherbloom/Library/Developer/CoreSimulator/Devices/CFDD3BF1-14EB-4BAF-AB8C-81ED1E6A847E/data/Containers/Bundle/Application/169EA9D5-E2F2-4EE5-9F84-0AA434F3C994/TallyUITests-Runner.app",
+      "id": "com.asherbloom.TallyUITests.xctrunner",
+      "version": "1.0",
+      "build": "1",
+      "receipt": false,
+      "signature": [
+        "Signature=adhoc",
+        "TeamIdentifier=not set"
+      ]
+    },
+    {
+      "path": "/Users/asherbloom/Library/Developer/CoreSimulator/Devices/CFDD3BF1-14EB-4BAF-AB8C-81ED1E6A847E/data/Containers/Bundle/Application/95765627-5EDD-4593-A89F-A30055CCCBCA/Tally.app",
+      "id": "com.asherbloom.Tally",
+      "version": "1.0.5",
+      "build": "27",
+      "receipt": false,
+      "signature": [
+        "Signature=adhoc",
+        "TeamIdentifier=not set"
+      ]
+    },
+    {
+      "path": "/private/tmp/tally-store-1205/mac/CheckUploadPackage/com.asherbloom.Tally.pkg/Payload/Tally.app",
+      "id": "com.asherbloom.Tally",
+      "version": "1.0.6",
+      "build": "28",
+      "receipt": false,
+      "signature": [
+        "Authority=Apple Distribution: Asher  Bloom (Q5VAMXPYZN)",
+        "Authority=Apple Worldwide Developer Relations Certification Authority",
+        "Authority=Apple Root CA",
+        "TeamIdentifier=Q5VAMXPYZN"
+      ]
+    },
+    {
+      "path": "/private/tmp/tally-store-1205/mac/Tally.xcarchive/Products/Applications/Tally.app",
+      "id": "com.asherbloom.Tally",
+      "version": "1.0.6",
+      "build": "28",
+      "receipt": false,
+      "signature": [
+        "Authority=Apple Development: Asher  Bloom (54WN4S5QLB)",
+        "Authority=Apple Worldwide Developer Relations Certification Authority",
+        "Authority=Apple Root CA",
+        "TeamIdentifier=Q5VAMXPYZN"
+      ]
+    },
+    {
+      "path": "/private/tmp/tally-store-1205/mac/CheckPackage/com.asherbloom.Tally.pkg/Payload/Tally.app",
+      "id": "com.asherbloom.Tally",
+      "version": "1.0.6",
+      "build": "28",
+      "receipt": false,
+      "signature": [
+        "Authority=Apple Distribution: Asher  Bloom (Q5VAMXPYZN)",
+        "Authority=Apple Worldwide Developer Relations Certification Authority",
+        "Authority=Apple Root CA",
+        "TeamIdentifier=Q5VAMXPYZN"
+      ]
+    },
+    {
+      "path": "/private/tmp/tally-store-1205/mobile/verify/Payload/Tally.app",
+      "id": "com.asherbloom.Tally",
+      "version": "1.0.6",
+      "build": "28",
+      "receipt": false,
+      "signature": [
+        "Authority=Apple Distribution: Asher  Bloom (Q5VAMXPYZN)",
+        "Authority=Apple Worldwide Developer Relations Certification Authority",
+        "Authority=Apple Root CA",
+        "TeamIdentifier=Q5VAMXPYZN"
+      ]
+    },
+    {
+      "path": "/private/tmp/tally-store-1205/mobile/Tally 1.0.6 iOS.xcarchive/Products/Applications/Tally.app",
+      "id": "com.asherbloom.Tally",
+      "version": "1.0.6",
+      "build": "28",
+      "receipt": false,
+      "signature": [
+        "Authority=Apple Development: Asher  Bloom (54WN4S5QLB)",
+        "Authority=Apple Worldwide Developer Relations Certification Authority",
+        "Authority=Apple Root CA",
+        "TeamIdentifier=Q5VAMXPYZN"
+      ]
+    },
+    {
+      "path": "/private/tmp/tally-store-1205/mobile/verify-upload/Payload/Tally.app",
+      "id": "com.asherbloom.Tally",
+      "version": "1.0.6",
+      "build": "28",
+      "receipt": false,
+      "signature": [
+        "Authority=Apple Distribution: Asher  Bloom (Q5VAMXPYZN)",
+        "Authority=Apple Worldwide Developer Relations Certification Authority",
+        "Authority=Apple Root CA",
+        "TeamIdentifier=Q5VAMXPYZN"
+      ]
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/T/XcodeDistPipeline.~~~ju7cIB/Root/Payload/Tally.app",
+      "id": "com.asherbloom.Tally",
+      "version": "1.0.6",
+      "build": "28",
+      "receipt": false,
+      "signature": [
+        "Authority=Apple Distribution: Asher  Bloom (Q5VAMXPYZN)",
+        "Authority=Apple Worldwide Developer Relations Certification Authority",
+        "Authority=Apple Root CA",
+        "TeamIdentifier=Q5VAMXPYZN"
+      ]
+    },
+    {
+      "path": "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/T/XcodeDistPipeline.~~~kY6lGt/Root/Applications/Tally.app",
+      "id": "com.asherbloom.Tally",
+      "version": "1.0.6",
+      "build": "28",
+      "receipt": false,
+      "signature": [
+        "Authority=Apple Distribution: Asher  Bloom (Q5VAMXPYZN)",
+        "Authority=Apple Worldwide Developer Relations Certification Authority",
+        "Authority=Apple Root CA",
+        "TeamIdentifier=Q5VAMXPYZN"
+      ]
+    }
+  ],
+  "beforeSymlinks": [
+    "/private/tmp/tally-store-1205/mac/DerivedData/Build/Intermediates.noindex/ArchiveIntermediates/Tally/BuildProductsPath/Release/Tally.app",
+    "/private/tmp/tally-store-1205/mobile/DerivedData/Build/Intermediates.noindex/ArchiveIntermediates/Tally/BuildProductsPath/Release-iphoneos/Tally.app"
+  ],
+  "runtimeStatesBefore": {
+    "CFDD3BF1-14EB-4BAF-AB8C-81ED1E6A847E": "Shutdown",
+    "54FE7359-47BA-48DB-A7F6-A247D24403E5": "Shutdown",
+    "4A7174E2-D504-41D2-852C-B4998DB729DD": "Shutdown",
+    "1D64BC9B-0D18-4BA1-A6D4-CB83EE0D617E": "Shutdown",
+    "F42483E5-AAB4-4F6E-B839-D53F96D11D62": "Shutdown",
+    "A9B15499-4AAA-4281-B4B6-245BCCDB419B": "Shutdown",
+    "239613EF-CBA4-4955-A15E-661A21DEC327": "Shutdown",
+    "84DD4049-565F-4450-A546-4A3DD758AB53": "Shutdown",
+    "83A61359-3D0E-4AAE-B2F2-0272F98199E4": "Shutdown",
+    "F3815B7A-AD2E-4640-8A99-6C2F49E13EA8": "Shutdown",
+    "98AAE5D2-B775-4483-B046-DFF196F62EC7": "Shutdown"
+  },
+  "launchServicesBefore": [
+    "/Applications/Tally.app",
+    "/Users/asherbloom/Applications/Tally Beta.app",
+    "/private/tmp/tally-noschedule.uEuukgHw/mac/Build/Products/Release/Tally.app",
+    "/private/tmp/tally-store-1205/mac/DerivedData/Build/Intermediates.noindex/ArchiveIntermediates/Tally/InstallationBuildProductsLocation/Applications/Tally.app"
+  ],
+  "installationLookupBefore": {
+    "com.asherbloom.Tally": [
+      "/Applications/Tally.app"
+    ],
+    "com.asherbloom.Tally.local": [
+      "/Users/asherbloom/Applications/Tally Beta.app"
+    ],
+    "com.asherbloom.TallyUITests.xctrunner": []
+  },
+  "scope": [
+    "/Applications",
+    "/Users/asherbloom/Applications",
+    "/Users/asherbloom/Downloads",
+    "/Users/asherbloom/Desktop",
+    "/Users/asherbloom/Documents",
+    "/Users/asherbloom/Library/Developer/Xcode",
+    "/Users/asherbloom/Library/Developer/CoreSimulator/Devices",
+    "/Users/asherbloom/Library/Mobile Documents/com~apple~CloudDocs",
+    "/Users/asherbloom/.Trash",
+    "/private/tmp",
+    "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/T",
+    "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C"
+  ],
+  "protectedSystemCaches": [
+    [
+      1,
+      "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WorkflowKit.BackgroundShortcutRunner.ShortcutsSandboxCache"
+    ],
+    [
+      1,
+      "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WebKit.WebContent.Sandbox"
+    ],
+    [
+      1,
+      "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.siriactionsd.ShortcutsSandboxCache"
+    ],
+    [
+      1,
+      "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WebKit.Networking.Sandbox"
+    ],
+    [
+      1,
+      "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.quicklook.ThumbnailsAgent/com.apple.QuickLook.thumbnailcache"
+    ],
+    [
+      1,
+      "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WebKit.GPU.Sandbox"
+    ]
+  ],
+  "alphaAfter": {
+    "path": "/Applications/Tally.app",
+    "id": "com.asherbloom.Tally",
+    "version": "1.0.5",
+    "build": "27",
+    "executableSHA256": "3325246cdb5e07f1f1091b33b2b6e8810b80a8ccfe0dc5f20d2985fb409a3a28",
+    "receiptSHA256": "590073085527d821ce42dfb0f8c8a0450ad06508462a149b46a45f884a21e47d",
+    "signedBy": "Apple Mac OS Application Signing"
+  },
+  "afterInventory": [
+    {
+      "path": "/Applications/Tally.app",
+      "id": "com.asherbloom.Tally",
+      "version": "1.0.5",
+      "build": "27",
+      "receipt": true,
+      "signature": [
+        "Authority=Apple Mac OS Application Signing",
+        "Authority=Apple Worldwide Developer Relations Certification Authority",
+        "Authority=Apple Root CA",
+        "TeamIdentifier=Q5VAMXPYZN"
+      ]
+    }
+  ],
+  "afterSymlinks": [],
+  "launchServicesAfter": [
+    "/Applications/Tally.app"
+  ],
+  "installationLookupAfter": {
+    "com.asherbloom.Tally": [
+      "/Applications/Tally.app"
+    ],
+    "com.asherbloom.Tally.local": [],
+    "com.asherbloom.TallyUITests.xctrunner": []
+  },
+  "runtimeStatesAfter": {
+    "CFDD3BF1-14EB-4BAF-AB8C-81ED1E6A847E": "Shutdown",
+    "54FE7359-47BA-48DB-A7F6-A247D24403E5": "Shutdown",
+    "4A7174E2-D504-41D2-852C-B4998DB729DD": "Shutdown",
+    "1D64BC9B-0D18-4BA1-A6D4-CB83EE0D617E": "Shutdown",
+    "F42483E5-AAB4-4F6E-B839-D53F96D11D62": "Shutdown",
+    "A9B15499-4AAA-4281-B4B6-245BCCDB419B": "Shutdown",
+    "239613EF-CBA4-4955-A15E-661A21DEC327": "Shutdown",
+    "84DD4049-565F-4450-A546-4A3DD758AB53": "Shutdown",
+    "83A61359-3D0E-4AAE-B2F2-0272F98199E4": "Shutdown",
+    "F3815B7A-AD2E-4640-8A99-6C2F49E13EA8": "Shutdown",
+    "98AAE5D2-B775-4483-B046-DFF196F62EC7": "Shutdown"
+  },
+  "afterEnumerationLimitations": [
+    [
+      1,
+      "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WorkflowKit.BackgroundShortcutRunner.ShortcutsSandboxCache"
+    ],
+    [
+      1,
+      "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WebKit.WebContent.Sandbox"
+    ],
+    [
+      1,
+      "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.siriactionsd.ShortcutsSandboxCache"
+    ],
+    [
+      1,
+      "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WebKit.Networking.Sandbox"
+    ],
+    [
+      1,
+      "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.quicklook.ThumbnailsAgent/com.apple.QuickLook.thumbnailcache"
+    ],
+    [
+      1,
+      "/private/var/folders/54/_fsmdvxd58j1g7w30vpzrb1c0000gn/C/com.apple.WebKit.GPU.Sandbox"
+    ]
+  ],
+  "spotlightExisting": [
+    "/Applications/Tally.app"
+  ],
+  "status": "complete",
+  "finishedUTC": "2026-12-05T20:38:34.432435+00:00"
+}

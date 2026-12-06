@@ -6,7 +6,7 @@
 	<false/>
 	<key>BGTaskSchedulerPermittedIdentifiers</key>
 	<array>
-		<string>com.asherbloom.Tally.reminderRefresh</string>
+		<string>$(PRODUCT_BUNDLE_IDENTIFIER).reminderRefresh</string>
 	</array>
 	<key>UIBackgroundModes</key>
 	<array>
@@ -22,7 +22,7 @@
 			<key>CFBundleTypeRole</key>
 			<string>Editor</string>
 			<key>LSHandlerRank</key>
-			<string>Owner</string>
+			<string>$(TALLY_DOCUMENT_HANDLER_RANK)</string>
 			<key>LSItemContentTypes</key>
 			<array>
 				<string>com.asherbloom.tally.document</string>

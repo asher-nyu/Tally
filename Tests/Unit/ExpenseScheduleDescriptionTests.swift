@@ -87,6 +87,17 @@ struct ExpenseScheduleDescriptionTests {
         }
     }
 
+    @Test(arguments: [EntryKind.income, .expense])
+    func noSetScheduleHasNoCalendarLabelOrOccurrenceCount(_ kind: EntryKind) {
+        let entry = Expense(merchant: "Fictional service", kind: kind, recurrence: .noSetSchedule)
+        for selected in [period(.month, 2026, 9), period(.year, 2026, 9)] {
+            let description = ExpenseScheduleDescription(expense: entry, period: selected)
+            #expect(description.date == nil)
+            #expect(description.occurrenceCount == nil)
+            #expect(!description.showsOccurrenceCount)
+        }
+    }
+
     private func period(_ kind: CashFlowPeriod.Kind, _ year: Int, _ month: Int) -> CashFlowPeriod {
         let calendar = CashFlowPeriod.calendar
         let selected = calendar.date(from: DateComponents(year: year, month: month, day: 1))!

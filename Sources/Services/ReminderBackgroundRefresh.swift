@@ -22,7 +22,7 @@ final class ReminderBackgroundRefresh {
         var now: @MainActor () -> Date = { .now }
     }
 
-    nonisolated static let identifier = "com.asherbloom.Tally.reminderRefresh"
+    nonisolated static let identifier = (Bundle.main.bundleIdentifier ?? "com.asherbloom.Tally") + ".reminderRefresh"
     nonisolated static let minimumDelay: TimeInterval = 15 * 60
     nonisolated static let maintenanceInterval: TimeInterval = 6 * 60 * 60
     nonisolated static let coverageMargin: TimeInterval = 24 * 60 * 60

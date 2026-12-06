@@ -23,9 +23,9 @@ struct ExpenseRowView: View {
                     categoryIcon
                     nameAndCategory
                     Spacer(minLength: 12)
-                    if !isCompact {
+                    if !isCompact, let date = schedule.date {
                         VStack(alignment: .leading, spacing: 4) {
-                            Label(schedule.date, systemImage: "calendar")
+                            Label(date, systemImage: "calendar")
                                 .font(.subheadline)
                             if schedule.showsOccurrenceCount, let count = schedule.occurrenceCount {
                                 Text(count)
@@ -65,7 +65,7 @@ struct ExpenseRowView: View {
                 .fixedSize(horizontal: false, vertical: true)
                 .help(expense.merchant)
             HStack(alignment: .firstTextBaseline, spacing: 6) {
-                Text(isCompact ? "\(entryDescription) · \(schedule.date)" : entryDescription)
+                Text(isCompact ? [entryDescription, schedule.date].compactMap { $0 }.joined(separator: " · ") : entryDescription)
                     .fixedSize(horizontal: false, vertical: true)
                 if let reminder = expense.reminder {
                     Image(systemName: "bell")
@@ -117,8 +117,7 @@ struct ExpenseRowView: View {
     }
 
     private var scheduleAccessibilityDescription: String {
-        ([billingDescription, schedule.date] + [schedule.occurrenceCount].compactMap { $0 })
-            .joined(separator: ", ")
+        [billingDescription, schedule.date, schedule.occurrenceCount].compactMap { $0 }.joined(separator: ", ")
     }
 
     private var rowAccessibilityDescription: String {
