@@ -292,7 +292,7 @@ struct MacDocumentLocation: NSViewRepresentable {
             case .unavailable:
                 "Turn on iCloud Drive in System Settings and check your connection."
             case .failed(let reason):
-                "iCloud Drive could not prepare the Tally folder. \(reason)"
+                "iCloud Drive could not prepare the \(CloudDocuments.folderName) folder. \(reason)"
             }
         }
     }

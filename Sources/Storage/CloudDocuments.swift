@@ -17,7 +17,9 @@ final class CloudDocuments {
 
     @ObservationIgnored private var preparationID = UUID()
     @ObservationIgnored private var identityObserver: NSObjectProtocol?
-    nonisolated private static let containerIdentifier = "iCloud.com.asherbloom.Tally"
+    nonisolated static var folderName: String {
+        Bundle.main.object(forInfoDictionaryKey: "CFBundleDisplayName") as? String ?? "Tally"
+    }
 
     private init() { }
 
@@ -30,7 +32,7 @@ final class CloudDocuments {
         if isPreparing { return "Checking iCloud Drive…" }
         switch state {
         case .available:
-            return "Documents in iCloud Drive’s Tally folder stay up to date across your devices."
+            return "Documents in iCloud Drive’s \(Self.folderName) folder stay up to date across your devices."
         case .unavailable:
             return "iCloud Drive is unavailable. Check your iCloud settings or choose another location."
         case .failed:
@@ -74,7 +76,7 @@ final class CloudDocuments {
     nonisolated private static func resolveDocumentsDirectory() -> State {
         let fileManager = FileManager.default
         guard let containerURL = fileManager.url(
-            forUbiquityContainerIdentifier: containerIdentifier
+            forUbiquityContainerIdentifier: nil
         ) else {
             return .unavailable
         }

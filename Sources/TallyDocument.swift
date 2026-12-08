@@ -14,7 +14,17 @@ final class TallyDocument: Document {
     var mutationError: String?
     let configuration: URLDocumentConfiguration?
 
+    #if os(macOS) && DEBUG
+    // Opening an existing file replaces the initial ledger with its stored ID.
+    // Only a ledger born in this beta document should receive the beta artwork.
+    private let initialLedgerID: UUID
+    private let betaArtwork = MacBetaDocumentArtwork()
+    #endif
+
     init(ledger: Ledger = Ledger(), configuration: URLDocumentConfiguration? = nil) {
+        #if os(macOS) && DEBUG
+        self.initialLedgerID = ledger.id
+        #endif
         self.ledger = ledger
         self.configuration = configuration
     }
@@ -94,7 +104,21 @@ final class TallyDocument: Document {
         }
     }
 
+    #if os(macOS) && DEBUG
+    nonisolated func writer(configuration: sending WriteConfiguration) -> sending MacBetaLedgerWriter {
+        MacBetaLedgerWriter(
+            standardWriter: Self.standardWriter(configuration),
+            initialLedgerID: initialLedgerID,
+            artwork: betaArtwork
+        )
+    }
+    #else
     nonisolated func writer(configuration: sending WriteConfiguration) -> sending FileWrapperDocumentWriter<Ledger> {
+        Self.standardWriter(configuration)
+    }
+    #endif
+
+    private nonisolated static func standardWriter(_ configuration: sending DocumentWriteConfiguration) -> sending FileWrapperDocumentWriter<Ledger> {
         FileWrapperDocumentWriter(configuration) { ledger, _ in
             FileWrapper(regularFileWithContents: try LedgerCodec.encode(ledger))
         }

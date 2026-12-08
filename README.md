@@ -32,7 +32,7 @@ In Xcode, select the **Tally** scheme and choose **My Mac** or an installed iPho
 
 Debug builds **Tally Beta.app** with the bundle identifier `com.asherbloom.Tally.local`. Its indigo icon keeps Tally’s folded shapes and uses a periwinkle accent. The local Mac install lives at `~/Applications/Tally Beta.app`. Release builds **Tally.app** with the green icon and bundle identifier `com.asherbloom.Tally`.
 
-Both builds use the same iCloud Documents container, `iCloud.com.asherbloom.Tally`. Each bundle identifier needs a provisioning profile with access to that container. If you use different identifiers, update the Xcode signing settings, `Sources/Tally.entitlements`, `Sources/Tally-macOS.entitlements`, `Sources/Info.plist`, and the container identifier in `Sources/Storage/CloudDocuments.swift` together.
+Tally Beta stores its documents in **iCloud Drive → Tally Beta** using `iCloud.com.asherbloom.Tally.local`. The App Store build uses **iCloud Drive → Tally** and `iCloud.com.asherbloom.Tally`. Each bundle needs a provisioning profile for its own container. The app opens the default container from its signed entitlements.
 
 ## Files and privacy
 
